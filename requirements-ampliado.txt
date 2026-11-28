@@ -1,0 +1,7 @@
+# Python 3.9. Extended evaluation (resultados_colab/ampliado/entorno_*.json): the environment of the
+# main study plus LightGBM, CatBoost and Optuna.
+#   pip install -r requirements-ampliado.txt --extra-index-url https://download.pytorch.org/whl/cu118
+-r requirements-clasicos-v2.txt
+lightgbm==4.6.0
+catboost==1.2.8
+optuna==4.2.1

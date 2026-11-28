@@ -1,0 +1,58 @@
+2026-11-28 00:02:03 Entorno: {'grupo': 'tabpfn35', 'python': '3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-40GB', 'memoria_gpu_gb': 42.4, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '9.1.0', 'torch': '2.14.1+cu130', 'scikit-learn': '1.6.1', 'xgboost': '3.4.1', 'lightgbm': '4.6.0', 'catboost': 'no instalado', 'optuna': 'no instalado', 'tensorflow': '2.21.0', 'numpy': '2.4.6', 'pandas': '2.2.3', 'scipy': '1.16.3'}
+2026-11-28 00:02:04 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-28 00:02:04 Pendientes: 50 ajustes (tabpfn35)
+2026-11-28 00:03:05 [1/50] 1000_rep0 defecto TabPFN-3.5: PR-AUC 0.1484, ROC-AUC 0.8698, recall@5%FPR 0.4812 | 50k 0.1360 (publicado 0.1362) | ajuste 0.6 s, predicción 52.3 s | 1 min transcurridos
+2026-11-28 00:04:24 [2/50] 2500_rep0 defecto TabPFN-3.5: PR-AUC 0.1716, ROC-AUC 0.8790, recall@5%FPR 0.5097 | 50k 0.1553 (publicado 0.1554) | ajuste 0.6 s, predicción 71.0 s | 2 min transcurridos
+2026-11-28 00:06:14 [3/50] 5000_rep0 defecto TabPFN-3.5: PR-AUC 0.1838, ROC-AUC 0.8872, recall@5%FPR 0.5257 | 50k 0.1635 (publicado 0.1639) | ajuste 0.6 s, predicción 98.7 s | 4 min transcurridos
+2026-11-28 00:09:22 [4/50] 10000_rep0 defecto TabPFN-3.5: PR-AUC 0.1975, ROC-AUC 0.8927, recall@5%FPR 0.5393 | 50k 0.1736 (publicado 0.1737) | ajuste 0.7 s, predicción 169.5 s | 7 min transcurridos
+2026-11-28 00:39:13 [5/50] completo_rep0 defecto TabPFN-3.5: PR-AUC 0.2059, ROC-AUC 0.8970, recall@5%FPR 0.5556 | 50k 0.1835 (publicado 0.1833) | ajuste 2.1 s, predicción 1632.2 s | 37 min transcurridos
+2026-11-28 00:40:13 [6/50] 1000_rep1 defecto TabPFN-3.5: PR-AUC 0.1458, ROC-AUC 0.8692, recall@5%FPR 0.4698 | 50k 0.1383 (publicado 0.1384) | ajuste 0.6 s, predicción 52.4 s | 38 min transcurridos
+2026-11-28 00:41:32 [7/50] 2500_rep1 defecto TabPFN-3.5: PR-AUC 0.1835, ROC-AUC 0.8874, recall@5%FPR 0.5247 | 50k 0.1670 (publicado 0.1669) | ajuste 0.6 s, predicción 71.1 s | 39 min transcurridos
+2026-11-28 00:43:22 [8/50] 5000_rep1 defecto TabPFN-3.5: PR-AUC 0.1895, ROC-AUC 0.8896, recall@5%FPR 0.5344 | 50k 0.1699 (publicado 0.1697) | ajuste 0.6 s, predicción 98.6 s | 41 min transcurridos
+2026-11-28 00:46:30 [9/50] 10000_rep1 defecto TabPFN-3.5: PR-AUC 0.1956, ROC-AUC 0.8931, recall@5%FPR 0.5459 | 50k 0.1744 (publicado 0.1744) | ajuste 0.7 s, predicción 169.8 s | 44 min transcurridos
+2026-11-28 01:16:22 [10/50] completo_rep1 defecto TabPFN-3.5: PR-AUC 0.2042, ROC-AUC 0.8962, recall@5%FPR 0.5532 | 50k 0.1810 (publicado 0.1809) | ajuste 2.0 s, predicción 1632.7 s | 74 min transcurridos
+2026-11-28 01:17:21 [11/50] 1000_rep2 defecto TabPFN-3.5: PR-AUC 0.1491, ROC-AUC 0.8662, recall@5%FPR 0.4729 | 50k 0.1309 (publicado 0.1312) | ajuste 0.6 s, predicción 52.4 s | 75 min transcurridos
+2026-11-28 01:18:42 [12/50] 2500_rep2 defecto TabPFN-3.5: PR-AUC 0.1772, ROC-AUC 0.8828, recall@5%FPR 0.5153 | 50k 0.1560 (publicado 0.1563) | ajuste 0.6 s, predicción 72.0 s | 77 min transcurridos
+2026-11-28 01:20:32 [13/50] 5000_rep2 defecto TabPFN-3.5: PR-AUC 0.1922, ROC-AUC 0.8899, recall@5%FPR 0.5382 | 50k 0.1732 (publicado 0.1732) | ajuste 0.6 s, predicción 99.1 s | 78 min transcurridos
+2026-11-28 01:23:41 [14/50] 10000_rep2 defecto TabPFN-3.5: PR-AUC 0.1979, ROC-AUC 0.8928, recall@5%FPR 0.5427 | 50k 0.1745 (publicado 0.1744) | ajuste 0.7 s, predicción 170.2 s | 82 min transcurridos
+2026-11-28 01:53:33 [15/50] completo_rep2 defecto TabPFN-3.5: PR-AUC 0.2049, ROC-AUC 0.8967, recall@5%FPR 0.5539 | 50k 0.1785 (publicado 0.1785) | ajuste 2.3 s, predicción 1633.0 s | 111 min transcurridos
+2026-11-28 01:54:32 [16/50] 1000_rep3 defecto TabPFN-3.5: PR-AUC 0.1406, ROC-AUC 0.8704, recall@5%FPR 0.4684 | 50k 0.1306 (publicado 0.1304) | ajuste 0.6 s, predicción 51.9 s | 112 min transcurridos
+2026-11-28 01:55:52 [17/50] 2500_rep3 defecto TabPFN-3.5: PR-AUC 0.1679, ROC-AUC 0.8857, recall@5%FPR 0.5257 | 50k 0.1482 (publicado 0.1482) | ajuste 0.6 s, predicción 71.4 s | 114 min transcurridos
+2026-11-28 01:57:42 [18/50] 5000_rep3 defecto TabPFN-3.5: PR-AUC 0.1830, ROC-AUC 0.8916, recall@5%FPR 0.5354 | 50k 0.1622 (publicado 0.1623) | ajuste 0.6 s, predicción 98.9 s | 116 min transcurridos
+2026-11-28 02:00:50 [19/50] 10000_rep3 defecto TabPFN-3.5: PR-AUC 0.1955, ROC-AUC 0.8932, recall@5%FPR 0.5473 | 50k 0.1710 (publicado 0.1712) | ajuste 0.7 s, predicción 170.1 s | 119 min transcurridos
+2026-11-28 14:59:28 Entorno: {'grupo': 'tabpfn35', 'python': '3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-40GB', 'memoria_gpu_gb': 42.4, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '9.1.0', 'torch': '2.14.1+cu130', 'scikit-learn': '1.6.1', 'xgboost': '3.4.1', 'lightgbm': '4.6.0', 'catboost': 'no instalado', 'optuna': 'no instalado', 'tensorflow': '2.21.0', 'numpy': '2.4.6', 'pandas': '2.2.3', 'scipy': '1.16.3'}
+2026-11-28 14:59:29 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-28 14:59:29 Reanudando: 19 resultados ya guardados en resultados_tabpfn35.csv
+2026-11-28 14:59:29 Pendientes: 31 ajustes (tabpfn35)
+2026-11-28 15:29:11 [1/31] completo_rep3 defecto TabPFN-3.5: PR-AUC 0.2044, ROC-AUC 0.8963, recall@5%FPR 0.5542 | 50k 0.1789 (publicado 0.1789) | ajuste 6.2 s, predicción 1616.5 s | 30 min transcurridos
+2026-11-28 15:30:11 [2/31] 1000_rep4 defecto TabPFN-3.5: PR-AUC 0.1431, ROC-AUC 0.8598, recall@5%FPR 0.4639 | 50k 0.1320 (publicado 0.1321) | ajuste 0.6 s, predicción 52.8 s | 31 min transcurridos
+2026-11-28 15:31:31 [3/31] 2500_rep4 defecto TabPFN-3.5: PR-AUC 0.1746, ROC-AUC 0.8800, recall@5%FPR 0.5222 | 50k 0.1550 (publicado 0.1548) | ajuste 0.6 s, predicción 71.1 s | 32 min transcurridos
+2026-11-28 15:33:21 [4/31] 5000_rep4 defecto TabPFN-3.5: PR-AUC 0.1853, ROC-AUC 0.8863, recall@5%FPR 0.5327 | 50k 0.1639 (publicado 0.1640) | ajuste 0.6 s, predicción 98.6 s | 34 min transcurridos
+2026-11-28 15:36:27 [5/31] 10000_rep4 defecto TabPFN-3.5: PR-AUC 0.1916, ROC-AUC 0.8883, recall@5%FPR 0.5361 | 50k 0.1715 (publicado 0.1715) | ajuste 0.7 s, predicción 168.8 s | 37 min transcurridos
+2026-11-28 16:06:03 [6/31] completo_rep4 defecto TabPFN-3.5: PR-AUC 0.2043, ROC-AUC 0.8963, recall@5%FPR 0.5559 | 50k 0.1790 (publicado 0.1789) | ajuste 2.1 s, predicción 1617.6 s | 67 min transcurridos
+2026-11-28 16:07:03 [7/31] 1000_rep5 defecto TabPFN-3.5: PR-AUC 0.1610, ROC-AUC 0.8735, recall@5%FPR 0.4913 | 50k 0.1524 (publicado 0.1524) | ajuste 0.6 s, predicción 53.1 s | 68 min transcurridos
+2026-11-28 16:08:24 [8/31] 2500_rep5 defecto TabPFN-3.5: PR-AUC 0.1760, ROC-AUC 0.8824, recall@5%FPR 0.5146 | 50k 0.1602 (publicado 0.1603) | ajuste 0.7 s, predicción 72.6 s | 69 min transcurridos
+2026-11-28 16:10:15 [9/31] 5000_rep5 defecto TabPFN-3.5: PR-AUC 0.1857, ROC-AUC 0.8896, recall@5%FPR 0.5323 | 50k 0.1708 (publicado 0.1709) | ajuste 0.6 s, predicción 99.9 s | 71 min transcurridos
+2026-11-28 16:13:22 [10/31] 10000_rep5 defecto TabPFN-3.5: PR-AUC 0.1954, ROC-AUC 0.8928, recall@5%FPR 0.5473 | 50k 0.1770 (publicado 0.1771) | ajuste 0.7 s, predicción 168.8 s | 74 min transcurridos
+2026-11-28 16:42:57 [11/31] completo_rep5 defecto TabPFN-3.5: PR-AUC 0.2049, ROC-AUC 0.8965, recall@5%FPR 0.5532 | 50k 0.1800 (publicado 0.1801) | ajuste 2.0 s, predicción 1617.1 s | 103 min transcurridos
+2026-11-28 16:43:55 [12/31] 1000_rep6 defecto TabPFN-3.5: PR-AUC 0.1389, ROC-AUC 0.8565, recall@5%FPR 0.4548 | 50k 0.1288 (publicado 0.1282) | ajuste 0.6 s, predicción 51.6 s | 104 min transcurridos
+2026-11-28 16:45:14 [13/31] 2500_rep6 defecto TabPFN-3.5: PR-AUC 0.1774, ROC-AUC 0.8812, recall@5%FPR 0.5177 | 50k 0.1644 (publicado 0.1644) | ajuste 0.6 s, predicción 70.2 s | 106 min transcurridos
+2026-11-28 16:47:03 [14/31] 5000_rep6 defecto TabPFN-3.5: PR-AUC 0.1854, ROC-AUC 0.8872, recall@5%FPR 0.5323 | 50k 0.1709 (publicado 0.1708) | ajuste 0.6 s, predicción 98.2 s | 108 min transcurridos
+2026-11-28 16:50:08 [15/31] 10000_rep6 defecto TabPFN-3.5: PR-AUC 0.1924, ROC-AUC 0.8907, recall@5%FPR 0.5327 | 50k 0.1731 (publicado 0.1731) | ajuste 0.7 s, predicción 167.0 s | 111 min transcurridos
+2026-11-28 17:19:43 [16/31] completo_rep6 defecto TabPFN-3.5: PR-AUC 0.2027, ROC-AUC 0.8963, recall@5%FPR 0.5535 | 50k 0.1797 (publicado 0.1797) | ajuste 2.1 s, predicción 1617.6 s | 140 min transcurridos
+2026-11-28 17:20:43 [17/31] 1000_rep7 defecto TabPFN-3.5: PR-AUC 0.1588, ROC-AUC 0.8707, recall@5%FPR 0.4858 | 50k 0.1476 (publicado 0.1478) | ajuste 0.6 s, predicción 52.7 s | 141 min transcurridos
+2026-11-28 17:22:02 [18/31] 2500_rep7 defecto TabPFN-3.5: PR-AUC 0.1790, ROC-AUC 0.8859, recall@5%FPR 0.5188 | 50k 0.1593 (publicado 0.1593) | ajuste 0.6 s, predicción 70.7 s | 143 min transcurridos
+2026-11-28 17:23:53 [19/31] 5000_rep7 defecto TabPFN-3.5: PR-AUC 0.1954, ROC-AUC 0.8916, recall@5%FPR 0.5313 | 50k 0.1718 (publicado 0.1715) | ajuste 0.6 s, predicción 100.2 s | 144 min transcurridos
+2026-11-28 17:27:00 [20/31] 10000_rep7 defecto TabPFN-3.5: PR-AUC 0.2002, ROC-AUC 0.8945, recall@5%FPR 0.5445 | 50k 0.1744 (publicado 0.1743) | ajuste 0.7 s, predicción 169.0 s | 148 min transcurridos
+2026-11-28 17:56:36 [21/31] completo_rep7 defecto TabPFN-3.5: PR-AUC 0.2046, ROC-AUC 0.8965, recall@5%FPR 0.5514 | 50k 0.1808 (publicado 0.1808) | ajuste 2.1 s, predicción 1617.6 s | 177 min transcurridos
+2026-11-28 17:57:29 [22/31] 1000_rep8 defecto TabPFN-3.5: PR-AUC 0.1457, ROC-AUC 0.8680, recall@5%FPR 0.4684 | 50k 0.1342 (publicado 0.1343) | ajuste 0.6 s, predicción 47.4 s | 178 min transcurridos
+2026-11-28 17:58:49 [23/31] 2500_rep8 defecto TabPFN-3.5: PR-AUC 0.1690, ROC-AUC 0.8774, recall@5%FPR 0.4986 | 50k 0.1506 (publicado 0.1505) | ajuste 0.6 s, predicción 70.8 s | 179 min transcurridos
+2026-11-28 18:00:37 [24/31] 5000_rep8 defecto TabPFN-3.5: PR-AUC 0.1823, ROC-AUC 0.8835, recall@5%FPR 0.5149 | 50k 0.1625 (publicado 0.1628) | ajuste 0.6 s, predicción 97.6 s | 181 min transcurridos
+2026-11-28 18:03:42 [25/31] 10000_rep8 defecto TabPFN-3.5: PR-AUC 0.1943, ROC-AUC 0.8889, recall@5%FPR 0.5295 | 50k 0.1725 (publicado 0.1725) | ajuste 0.7 s, predicción 166.7 s | 184 min transcurridos
+2026-11-28 18:33:18 [26/31] completo_rep8 defecto TabPFN-3.5: PR-AUC 0.2061, ROC-AUC 0.8969, recall@5%FPR 0.5532 | 50k 0.1798 (publicado 0.1797) | ajuste 2.0 s, predicción 1618.0 s | 214 min transcurridos
+2026-11-28 18:34:11 [27/31] 1000_rep9 defecto TabPFN-3.5: PR-AUC 0.1533, ROC-AUC 0.8695, recall@5%FPR 0.4778 | 50k 0.1465 (publicado 0.1464) | ajuste 0.5 s, predicción 47.0 s | 215 min transcurridos
+2026-11-28 18:35:29 [28/31] 2500_rep9 defecto TabPFN-3.5: PR-AUC 0.1794, ROC-AUC 0.8848, recall@5%FPR 0.5202 | 50k 0.1649 (publicado 0.1649) | ajuste 0.5 s, predicción 70.1 s | 216 min transcurridos
+2026-11-28 18:37:19 [29/31] 5000_rep9 defecto TabPFN-3.5: PR-AUC 0.1897, ROC-AUC 0.8909, recall@5%FPR 0.5337 | 50k 0.1695 (publicado 0.1695) | ajuste 0.6 s, predicción 98.3 s | 218 min transcurridos
+2026-11-28 18:40:23 [30/31] 10000_rep9 defecto TabPFN-3.5: PR-AUC 0.1900, ROC-AUC 0.8923, recall@5%FPR 0.5504 | 50k 0.1714 (publicado 0.1706) | ajuste 0.7 s, predicción 166.8 s | 221 min transcurridos
+2026-11-28 19:09:59 [31/31] completo_rep9 defecto TabPFN-3.5: PR-AUC 0.2025, ROC-AUC 0.8960, recall@5%FPR 0.5511 | 50k 0.1798 (publicado 0.1798) | ajuste 2.0 s, predicción 1617.9 s | 250 min transcurridos
+2026-11-28 19:09:59 Terminado.

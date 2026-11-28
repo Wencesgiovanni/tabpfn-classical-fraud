@@ -1,0 +1,324 @@
+2026-11-24 19:25:01 Entorno: {'grupo': 'boosting', 'python': '3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-40GB', 'memoria_gpu_gb': 42.4, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '2.1.3', 'torch': '2.7.1+cu118', 'scikit-learn': '1.6.1', 'xgboost': '2.1.4', 'lightgbm': '4.6.0', 'catboost': '1.2.8', 'optuna': '4.2.1', 'tensorflow': '2.11.0', 'numpy': '1.24.4', 'pandas': '2.3.1', 'scipy': '1.13.1'}
+2026-11-24 19:25:04 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-24 19:25:04 Pendientes: 300 ajustes (boosting)
+2026-11-24 19:25:06 [1/300] 1000_rep0 defecto XGBoost: PR-AUC 0.1134, ROC-AUC 0.8352, recall@5%FPR 0.4170 | 50k 0.1025 (publicado 0.1025) | ajuste 0.2 s, predicción 0.3 s | 0 min transcurridos
+2026-11-24 19:35:45 [2/300] 1000_rep0 ajustado XGBoost: PR-AUC 0.1311, ROC-AUC 0.8558, recall@5%FPR 0.4621 | ajuste 5.2 s, búsqueda 10.6 min, predicción 0.8 s | 11 min transcurridos
+2026-11-24 19:35:46 [3/300] 1000_rep0 defecto LightGBM: PR-AUC 0.1166, ROC-AUC 0.8326, recall@5%FPR 0.4149 | ajuste 0.1 s, predicción 0.2 s | 11 min transcurridos
+2026-11-24 19:37:23 [4/300] 1000_rep0 ajustado LightGBM: PR-AUC 0.1337, ROC-AUC 0.8570, recall@5%FPR 0.4649 | ajuste 1.2 s, búsqueda 1.5 min, predicción 2.9 s | 12 min transcurridos
+2026-11-24 19:37:25 [5/300] 1000_rep0 defecto CatBoost: PR-AUC 0.1294, ROC-AUC 0.8578, recall@5%FPR 0.4583 | ajuste 1.7 s, predicción 0.1 s | 12 min transcurridos
+2026-11-24 19:41:30 [6/300] 1000_rep0 ajustado CatBoost: PR-AUC 0.1311, ROC-AUC 0.8553, recall@5%FPR 0.4482 | ajuste 0.8 s, búsqueda 4.1 min, predicción 0.1 s | 16 min transcurridos
+2026-11-24 19:41:32 [7/300] 2500_rep0 defecto XGBoost: PR-AUC 0.1313, ROC-AUC 0.8498, recall@5%FPR 0.4420 | 50k 0.1247 (publicado 0.1247) | ajuste 0.3 s, predicción 0.3 s | 16 min transcurridos
+2026-11-24 19:54:07 [8/300] 2500_rep0 ajustado XGBoost: PR-AUC 0.1620, ROC-AUC 0.8720, recall@5%FPR 0.5021 | ajuste 5.9 s, búsqueda 12.6 min, predicción 0.3 s | 29 min transcurridos
+2026-11-24 19:54:10 [9/300] 2500_rep0 defecto LightGBM: PR-AUC 0.1279, ROC-AUC 0.8484, recall@5%FPR 0.4322 | ajuste 1.6 s, predicción 0.2 s | 29 min transcurridos
+2026-11-24 19:56:44 [10/300] 2500_rep0 ajustado LightGBM: PR-AUC 0.1608, ROC-AUC 0.8702, recall@5%FPR 0.5010 | ajuste 1.1 s, búsqueda 2.5 min, predicción 2.3 s | 32 min transcurridos
+2026-11-24 19:56:47 [11/300] 2500_rep0 defecto CatBoost: PR-AUC 0.1586, ROC-AUC 0.8707, recall@5%FPR 0.4816 | ajuste 2.1 s, predicción 0.1 s | 32 min transcurridos
+2026-11-24 20:02:28 [12/300] 2500_rep0 ajustado CatBoost: PR-AUC 0.1626, ROC-AUC 0.8750, recall@5%FPR 0.4969 | ajuste 3.1 s, búsqueda 5.7 min, predicción 0.1 s | 37 min transcurridos
+2026-11-24 20:02:30 [13/300] 5000_rep0 defecto XGBoost: PR-AUC 0.1386, ROC-AUC 0.8631, recall@5%FPR 0.4597 | 50k 0.1332 (publicado 0.1332) | ajuste 0.4 s, predicción 0.3 s | 37 min transcurridos
+2026-11-24 20:12:29 [14/300] 5000_rep0 ajustado XGBoost: PR-AUC 0.1696, ROC-AUC 0.8805, recall@5%FPR 0.5108 | ajuste 3.7 s, búsqueda 10.0 min, predicción 0.1 s | 47 min transcurridos
+2026-11-24 20:12:30 [15/300] 5000_rep0 defecto LightGBM: PR-AUC 0.1502, ROC-AUC 0.8715, recall@5%FPR 0.4743 | ajuste 0.2 s, predicción 0.2 s | 47 min transcurridos
+2026-11-24 20:15:19 [16/300] 5000_rep0 ajustado LightGBM: PR-AUC 0.1739, ROC-AUC 0.8849, recall@5%FPR 0.5202 | ajuste 0.9 s, búsqueda 2.8 min, predicción 1.6 s | 50 min transcurridos
+2026-11-24 20:15:22 [17/300] 5000_rep0 defecto CatBoost: PR-AUC 0.1667, ROC-AUC 0.8817, recall@5%FPR 0.5045 | ajuste 2.7 s, predicción 0.1 s | 50 min transcurridos
+2026-11-24 20:22:29 [18/300] 5000_rep0 ajustado CatBoost: PR-AUC 0.1766, ROC-AUC 0.8857, recall@5%FPR 0.5205 | ajuste 2.1 s, búsqueda 7.1 min, predicción 0.1 s | 57 min transcurridos
+2026-11-24 20:22:31 [19/300] 10000_rep0 defecto XGBoost: PR-AUC 0.1590, ROC-AUC 0.8723, recall@5%FPR 0.4889 | 50k 0.1529 (publicado 0.1529) | ajuste 0.4 s, predicción 0.3 s | 57 min transcurridos
+2026-11-24 20:34:45 [20/300] 10000_rep0 ajustado XGBoost: PR-AUC 0.1928, ROC-AUC 0.8910, recall@5%FPR 0.5382 | ajuste 6.3 s, búsqueda 12.2 min, predicción 0.3 s | 70 min transcurridos
+2026-11-24 20:34:46 [21/300] 10000_rep0 defecto LightGBM: PR-AUC 0.1691, ROC-AUC 0.8786, recall@5%FPR 0.5028 | ajuste 0.2 s, predicción 0.1 s | 70 min transcurridos
+2026-11-24 20:37:41 [22/300] 10000_rep0 ajustado LightGBM: PR-AUC 0.1871, ROC-AUC 0.8886, recall@5%FPR 0.5337 | ajuste 0.9 s, búsqueda 2.9 min, predicción 1.0 s | 73 min transcurridos
+2026-11-24 20:37:46 [23/300] 10000_rep0 defecto CatBoost: PR-AUC 0.1816, ROC-AUC 0.8857, recall@5%FPR 0.5236 | ajuste 4.2 s, predicción 0.1 s | 73 min transcurridos
+2026-11-24 20:47:04 [24/300] 10000_rep0 ajustado CatBoost: PR-AUC 0.1910, ROC-AUC 0.8898, recall@5%FPR 0.5365 | ajuste 5.6 s, búsqueda 9.3 min, predicción 0.1 s | 82 min transcurridos
+2026-11-24 20:47:07 [25/300] completo_rep0 defecto XGBoost: PR-AUC 0.1805, ROC-AUC 0.8869, recall@5%FPR 0.5261 | 50k 0.1574 (publicado 0.1574) | ajuste 1.0 s, predicción 0.2 s | 82 min transcurridos
+2026-11-24 21:00:49 [26/300] completo_rep0 ajustado XGBoost: PR-AUC 0.1992, ROC-AUC 0.8963, recall@5%FPR 0.5546 | ajuste 2.4 s, búsqueda 13.7 min, predicción 0.1 s | 96 min transcurridos
+2026-11-24 21:00:50 [27/300] completo_rep0 defecto LightGBM: PR-AUC 0.1921, ROC-AUC 0.8903, recall@5%FPR 0.5393 | ajuste 0.5 s, predicción 0.2 s | 96 min transcurridos
+2026-11-24 21:14:50 [28/300] completo_rep0 ajustado LightGBM: PR-AUC 0.2001, ROC-AUC 0.8961, recall@5%FPR 0.5504 | ajuste 12.1 s, búsqueda 13.8 min, predicción 5.0 s | 110 min transcurridos
+2026-11-24 21:14:57 [29/300] completo_rep0 defecto CatBoost: PR-AUC 0.1881, ROC-AUC 0.8922, recall@5%FPR 0.5330 | ajuste 6.7 s, predicción 0.1 s | 110 min transcurridos
+2026-11-24 21:31:54 [30/300] completo_rep0 ajustado CatBoost: PR-AUC 0.1999, ROC-AUC 0.8940, recall@5%FPR 0.5473 | ajuste 1.2 s, búsqueda 16.9 min, predicción 0.0 s | 127 min transcurridos
+2026-11-24 21:31:56 [31/300] 1000_rep1 defecto XGBoost: PR-AUC 0.1031, ROC-AUC 0.8420, recall@5%FPR 0.3996 | 50k 0.0940 (publicado 0.0940) | ajuste 0.2 s, predicción 0.3 s | 127 min transcurridos
+2026-11-24 22:59:18 Entorno: {'grupo': 'boosting', 'python': '3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-40GB', 'memoria_gpu_gb': 42.4, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '2.1.3', 'torch': '2.7.1+cu118', 'scikit-learn': '1.6.1', 'xgboost': '2.1.4', 'lightgbm': '4.6.0', 'catboost': '1.2.8', 'optuna': '4.2.1', 'tensorflow': '2.11.0', 'numpy': '1.24.4', 'pandas': '2.3.1', 'scipy': '1.13.1'}
+2026-11-24 22:59:27 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-24 22:59:29 Reanudando: 31 resultados ya guardados en resultados_boosting.csv
+2026-11-24 22:59:29 Pendientes: 269 ajustes (boosting)
+2026-11-24 23:09:03 [1/269] 1000_rep1 ajustado XGBoost: PR-AUC 0.1403, ROC-AUC 0.8641, recall@5%FPR 0.4649 | ajuste 2.7 s, búsqueda 9.5 min, predicción 0.4 s | 10 min transcurridos
+2026-11-24 23:09:04 [2/269] 1000_rep1 defecto LightGBM: PR-AUC 0.1095, ROC-AUC 0.8361, recall@5%FPR 0.3933 | ajuste 0.1 s, predicción 0.2 s | 10 min transcurridos
+2026-11-24 23:09:57 [3/269] 1000_rep1 ajustado LightGBM: PR-AUC 0.1236, ROC-AUC 0.8534, recall@5%FPR 0.4444 | ajuste 0.1 s, búsqueda 0.9 min, predicción 0.2 s | 10 min transcurridos
+2026-11-24 23:10:00 [4/269] 1000_rep1 defecto CatBoost: PR-AUC 0.1322, ROC-AUC 0.8629, recall@5%FPR 0.4552 | ajuste 1.7 s, predicción 0.1 s | 11 min transcurridos
+2026-11-24 23:15:15 [5/269] 1000_rep1 ajustado CatBoost: PR-AUC 0.1386, ROC-AUC 0.8669, recall@5%FPR 0.4614 | ajuste 2.5 s, búsqueda 5.2 min, predicción 0.1 s | 16 min transcurridos
+2026-11-24 23:15:17 [6/269] 2500_rep1 defecto XGBoost: PR-AUC 0.1308, ROC-AUC 0.8595, recall@5%FPR 0.4548 | 50k 0.1127 (publicado 0.1127) | ajuste 0.3 s, predicción 0.3 s | 16 min transcurridos
+2026-11-24 23:27:13 [7/269] 2500_rep1 ajustado XGBoost: PR-AUC 0.1741, ROC-AUC 0.8829, recall@5%FPR 0.5136 | ajuste 7.3 s, búsqueda 11.9 min, predicción 0.2 s | 28 min transcurridos
+2026-11-24 23:27:14 [8/269] 2500_rep1 defecto LightGBM: PR-AUC 0.1382, ROC-AUC 0.8610, recall@5%FPR 0.4566 | ajuste 0.1 s, predicción 0.2 s | 28 min transcurridos
+2026-11-24 23:29:37 [9/269] 2500_rep1 ajustado LightGBM: PR-AUC 0.1702, ROC-AUC 0.8828, recall@5%FPR 0.5132 | ajuste 1.4 s, búsqueda 2.3 min, predicción 3.0 s | 30 min transcurridos
+2026-11-24 23:29:39 [10/269] 2500_rep1 defecto CatBoost: PR-AUC 0.1516, ROC-AUC 0.8764, recall@5%FPR 0.4934 | ajuste 2.1 s, predicción 0.1 s | 30 min transcurridos
+2026-11-25 00:38:13 Entorno: {'grupo': 'boosting', 'python': '3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-80GB', 'memoria_gpu_gb': 85.1, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '2.1.3', 'torch': '2.7.1+cu118', 'scikit-learn': '1.6.1', 'xgboost': '2.1.4', 'lightgbm': '4.6.0', 'catboost': '1.2.8', 'optuna': '4.2.1', 'tensorflow': '2.11.0', 'numpy': '1.24.4', 'pandas': '2.3.1', 'scipy': '1.13.1'}
+2026-11-25 00:38:24 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-25 00:38:26 Reanudando: 41 resultados ya guardados en resultados_boosting.csv
+2026-11-25 00:38:26 Pendientes: 259 ajustes (boosting)
+2026-11-25 00:44:59 [1/259] 2500_rep1 ajustado CatBoost: PR-AUC 0.1691, ROC-AUC 0.8834, recall@5%FPR 0.5139 | ajuste 3.0 s, búsqueda 6.5 min, predicción 0.1 s | 7 min transcurridos
+2026-11-25 00:45:01 [2/259] 5000_rep1 defecto XGBoost: PR-AUC 0.1380, ROC-AUC 0.8699, recall@5%FPR 0.4732 | 50k 0.1284 (publicado 0.1284) | ajuste 0.4 s, predicción 0.3 s | 7 min transcurridos
+2026-11-25 00:59:24 [3/259] 5000_rep1 ajustado XGBoost: PR-AUC 0.1780, ROC-AUC 0.8869, recall@5%FPR 0.5261 | ajuste 10.2 s, búsqueda 14.4 min, predicción 0.4 s | 21 min transcurridos
+2026-11-25 00:59:26 [4/259] 5000_rep1 defecto LightGBM: PR-AUC 0.1449, ROC-AUC 0.8739, recall@5%FPR 0.4771 | ajuste 0.2 s, predicción 0.2 s | 21 min transcurridos
+2026-11-25 01:03:37 [5/259] 5000_rep1 ajustado LightGBM: PR-AUC 0.1682, ROC-AUC 0.8832, recall@5%FPR 0.5153 | ajuste 1.4 s, búsqueda 4.1 min, predicción 3.4 s | 25 min transcurridos
+2026-11-25 01:03:40 [6/259] 5000_rep1 defecto CatBoost: PR-AUC 0.1611, ROC-AUC 0.8809, recall@5%FPR 0.5031 | ajuste 2.7 s, predicción 0.1 s | 25 min transcurridos
+2026-11-25 01:11:29 [7/259] 5000_rep1 ajustado CatBoost: PR-AUC 0.1758, ROC-AUC 0.8856, recall@5%FPR 0.5240 | ajuste 3.9 s, búsqueda 7.8 min, predicción 0.1 s | 33 min transcurridos
+2026-11-25 01:11:32 [8/259] 10000_rep1 defecto XGBoost: PR-AUC 0.1531, ROC-AUC 0.8755, recall@5%FPR 0.4955 | 50k 0.1366 (publicado 0.1366) | ajuste 0.4 s, predicción 0.3 s | 33 min transcurridos
+2026-11-25 01:22:44 [9/259] 10000_rep1 ajustado XGBoost: PR-AUC 0.1823, ROC-AUC 0.8892, recall@5%FPR 0.5334 | ajuste 10.4 s, búsqueda 11.2 min, predicción 0.4 s | 44 min transcurridos
+2026-11-25 01:22:45 [10/259] 10000_rep1 defecto LightGBM: PR-AUC 0.1595, ROC-AUC 0.8778, recall@5%FPR 0.4969 | ajuste 0.2 s, predicción 0.1 s | 44 min transcurridos
+2026-11-25 01:27:21 [11/259] 10000_rep1 ajustado LightGBM: PR-AUC 0.1815, ROC-AUC 0.8881, recall@5%FPR 0.5313 | ajuste 5.0 s, búsqueda 4.5 min, predicción 2.6 s | 49 min transcurridos
+2026-11-25 01:27:25 [12/259] 10000_rep1 defecto CatBoost: PR-AUC 0.1710, ROC-AUC 0.8850, recall@5%FPR 0.5219 | ajuste 4.3 s, predicción 0.1 s | 49 min transcurridos
+2026-11-25 01:39:30 [13/259] 10000_rep1 ajustado CatBoost: PR-AUC 0.1834, ROC-AUC 0.8892, recall@5%FPR 0.5341 | ajuste 5.7 s, búsqueda 12.1 min, predicción 0.1 s | 61 min transcurridos
+2026-11-25 01:39:33 [14/259] completo_rep1 defecto XGBoost: PR-AUC 0.1707, ROC-AUC 0.8856, recall@5%FPR 0.5208 | 50k 0.1527 (publicado 0.1527) | ajuste 1.0 s, predicción 0.3 s | 61 min transcurridos
+2026-11-25 01:54:42 [15/259] completo_rep1 ajustado XGBoost: PR-AUC 0.1989, ROC-AUC 0.8950, recall@5%FPR 0.5466 | ajuste 5.6 s, búsqueda 15.1 min, predicción 0.2 s | 76 min transcurridos
+2026-11-25 01:54:43 [16/259] completo_rep1 defecto LightGBM: PR-AUC 0.1907, ROC-AUC 0.8912, recall@5%FPR 0.5347 | ajuste 0.5 s, predicción 0.2 s | 76 min transcurridos
+2026-11-25 02:07:17 [17/259] completo_rep1 ajustado LightGBM: PR-AUC 0.1986, ROC-AUC 0.8954, recall@5%FPR 0.5486 | ajuste 8.8 s, búsqueda 12.5 min, predicción 3.2 s | 89 min transcurridos
+2026-11-25 02:07:25 [18/259] completo_rep1 defecto CatBoost: PR-AUC 0.1867, ROC-AUC 0.8909, recall@5%FPR 0.5382 | ajuste 6.7 s, predicción 0.1 s | 89 min transcurridos
+2026-11-25 02:27:11 [19/259] completo_rep1 ajustado CatBoost: PR-AUC 0.2013, ROC-AUC 0.8949, recall@5%FPR 0.5511 | ajuste 11.7 s, búsqueda 19.8 min, predicción 0.1 s | 109 min transcurridos
+2026-11-25 02:27:13 [20/259] 1000_rep2 defecto XGBoost: PR-AUC 0.0840, ROC-AUC 0.8111, recall@5%FPR 0.3607 | 50k 0.0732 (publicado 0.0732) | ajuste 0.2 s, predicción 0.3 s | 109 min transcurridos
+2026-11-25 02:39:56 [21/259] 1000_rep2 ajustado XGBoost: PR-AUC 0.1157, ROC-AUC 0.8460, recall@5%FPR 0.4183 | ajuste 6.3 s, búsqueda 12.7 min, predicción 0.3 s | 122 min transcurridos
+2026-11-25 02:39:57 [22/259] 1000_rep2 defecto LightGBM: PR-AUC 0.0804, ROC-AUC 0.8070, recall@5%FPR 0.3388 | ajuste 0.1 s, predicción 0.2 s | 122 min transcurridos
+2026-11-25 02:41:37 [23/259] 1000_rep2 ajustado LightGBM: PR-AUC 0.1095, ROC-AUC 0.8383, recall@5%FPR 0.4086 | ajuste 0.5 s, búsqueda 1.6 min, predicción 0.9 s | 123 min transcurridos
+2026-11-25 02:41:39 [24/259] 1000_rep2 defecto CatBoost: PR-AUC 0.1169, ROC-AUC 0.8455, recall@5%FPR 0.4256 | ajuste 1.7 s, predicción 0.1 s | 123 min transcurridos
+2026-11-25 02:51:25 [25/259] 1000_rep2 ajustado CatBoost: PR-AUC 0.1123, ROC-AUC 0.8366, recall@5%FPR 0.4124 | ajuste 7.3 s, búsqueda 9.7 min, predicción 0.1 s | 133 min transcurridos
+2026-11-25 02:51:27 [26/259] 2500_rep2 defecto XGBoost: PR-AUC 0.1109, ROC-AUC 0.8380, recall@5%FPR 0.4180 | 50k 0.0980 (publicado 0.0980) | ajuste 0.3 s, predicción 0.3 s | 133 min transcurridos
+2026-11-25 03:05:02 [27/259] 2500_rep2 ajustado XGBoost: PR-AUC 0.1482, ROC-AUC 0.8681, recall@5%FPR 0.4816 | ajuste 9.8 s, búsqueda 13.6 min, predicción 0.4 s | 147 min transcurridos
+2026-11-25 03:05:03 [28/259] 2500_rep2 defecto LightGBM: PR-AUC 0.1174, ROC-AUC 0.8458, recall@5%FPR 0.4336 | ajuste 0.2 s, predicción 0.2 s | 147 min transcurridos
+2026-11-25 03:07:03 [29/259] 2500_rep2 ajustado LightGBM: PR-AUC 0.1226, ROC-AUC 0.8434, recall@5%FPR 0.4319 | ajuste 0.3 s, búsqueda 2.0 min, predicción 0.2 s | 149 min transcurridos
+2026-11-25 03:07:06 [30/259] 2500_rep2 defecto CatBoost: PR-AUC 0.1377, ROC-AUC 0.8639, recall@5%FPR 0.4632 | ajuste 2.2 s, predicción 0.1 s | 149 min transcurridos
+2026-11-25 03:18:02 [31/259] 2500_rep2 ajustado CatBoost: PR-AUC 0.1252, ROC-AUC 0.8516, recall@5%FPR 0.4510 | ajuste 4.4 s, búsqueda 10.9 min, predicción 0.1 s | 160 min transcurridos
+2026-11-25 03:18:04 [32/259] 5000_rep2 defecto XGBoost: PR-AUC 0.1381, ROC-AUC 0.8563, recall@5%FPR 0.4607 | 50k 0.1232 (publicado 0.1232) | ajuste 0.4 s, predicción 0.3 s | 160 min transcurridos
+2026-11-25 03:31:27 [33/259] 5000_rep2 ajustado XGBoost: PR-AUC 0.1685, ROC-AUC 0.8797, recall@5%FPR 0.5181 | ajuste 8.9 s, búsqueda 13.4 min, predicción 0.5 s | 173 min transcurridos
+2026-11-25 03:31:28 [34/259] 5000_rep2 defecto LightGBM: PR-AUC 0.1407, ROC-AUC 0.8567, recall@5%FPR 0.4587 | ajuste 0.5 s, predicción 0.2 s | 173 min transcurridos
+2026-11-25 03:35:15 [35/259] 5000_rep2 ajustado LightGBM: PR-AUC 0.1686, ROC-AUC 0.8791, recall@5%FPR 0.5153 | ajuste 0.9 s, búsqueda 3.7 min, predicción 1.3 s | 177 min transcurridos
+2026-11-25 03:35:19 [36/259] 5000_rep2 defecto CatBoost: PR-AUC 0.1594, ROC-AUC 0.8744, recall@5%FPR 0.4899 | ajuste 2.8 s, predicción 0.1 s | 177 min transcurridos
+2026-11-25 03:44:24 [37/259] 5000_rep2 ajustado CatBoost: PR-AUC 0.1663, ROC-AUC 0.8776, recall@5%FPR 0.5094 | ajuste 5.5 s, búsqueda 9.1 min, predicción 0.1 s | 186 min transcurridos
+2026-11-25 03:44:26 [38/259] 10000_rep2 defecto XGBoost: PR-AUC 0.1469, ROC-AUC 0.8661, recall@5%FPR 0.4694 | 50k 0.1394 (publicado 0.1394) | ajuste 0.4 s, predicción 0.3 s | 186 min transcurridos
+2026-11-25 03:55:14 [39/259] 10000_rep2 ajustado XGBoost: PR-AUC 0.1836, ROC-AUC 0.8853, recall@5%FPR 0.5330 | ajuste 2.1 s, búsqueda 10.8 min, predicción 0.1 s | 197 min transcurridos
+2026-11-25 03:55:15 [40/259] 10000_rep2 defecto LightGBM: PR-AUC 0.1577, ROC-AUC 0.8734, recall@5%FPR 0.4976 | ajuste 0.2 s, predicción 0.2 s | 197 min transcurridos
+2026-11-25 03:58:25 [41/259] 10000_rep2 ajustado LightGBM: PR-AUC 0.1742, ROC-AUC 0.8797, recall@5%FPR 0.5101 | ajuste 1.2 s, búsqueda 3.1 min, predicción 1.8 s | 200 min transcurridos
+2026-11-25 03:58:30 [42/259] 10000_rep2 defecto CatBoost: PR-AUC 0.1690, ROC-AUC 0.8809, recall@5%FPR 0.5076 | ajuste 4.3 s, predicción 0.1 s | 200 min transcurridos
+2026-11-25 04:10:29 [43/259] 10000_rep2 ajustado CatBoost: PR-AUC 0.1783, ROC-AUC 0.8850, recall@5%FPR 0.5250 | ajuste 5.9 s, búsqueda 12.0 min, predicción 0.1 s | 212 min transcurridos
+2026-11-25 04:10:32 [44/259] completo_rep2 defecto XGBoost: PR-AUC 0.1779, ROC-AUC 0.8862, recall@5%FPR 0.5191 | 50k 0.1593 (publicado 0.1593) | ajuste 1.0 s, predicción 0.2 s | 212 min transcurridos
+2026-11-25 20:15:00 Entorno: {'grupo': 'boosting', 'python': '3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-80GB', 'memoria_gpu_gb': 85.1, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '2.1.3', 'torch': '2.7.1+cu118', 'scikit-learn': '1.6.1', 'xgboost': '2.1.4', 'lightgbm': '4.6.0', 'catboost': '1.2.8', 'optuna': '4.2.1', 'tensorflow': '2.11.0', 'numpy': '1.24.4', 'pandas': '2.3.1', 'scipy': '1.13.1'}
+2026-11-25 20:15:07 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-25 20:15:08 Reanudando: 85 resultados ya guardados en resultados_boosting.csv
+2026-11-25 20:15:08 Pendientes: 215 ajustes (boosting)
+2026-11-25 20:26:56 Entorno: {'grupo': 'boosting', 'python': '3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-40GB', 'memoria_gpu_gb': 42.4, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '2.1.3', 'torch': '2.7.1+cu118', 'scikit-learn': '1.6.1', 'xgboost': '2.1.4', 'lightgbm': '4.6.0', 'catboost': '1.2.8', 'optuna': '4.2.1', 'tensorflow': '2.11.0', 'numpy': '1.24.4', 'pandas': '2.3.1', 'scipy': '1.13.1'}
+2026-11-25 20:27:03 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-25 20:27:04 Reanudando: 85 resultados ya guardados en resultados_boosting.csv
+2026-11-25 20:27:04 Pendientes: 215 ajustes (boosting)
+2026-11-25 20:39:50 [1/215] completo_rep2 ajustado XGBoost: PR-AUC 0.1994, ROC-AUC 0.8962, recall@5%FPR 0.5504 | ajuste 3.6 s, búsqueda 12.7 min, predicción 0.1 s | 13 min transcurridos
+2026-11-25 20:39:55 [2/215] completo_rep2 defecto LightGBM: PR-AUC 0.1870, ROC-AUC 0.8911, recall@5%FPR 0.5323 | ajuste 3.7 s, predicción 0.2 s | 13 min transcurridos
+2026-11-25 20:51:45 [3/215] completo_rep2 ajustado LightGBM: PR-AUC 0.1901, ROC-AUC 0.8935, recall@5%FPR 0.5441 | ajuste 9.6 s, búsqueda 11.7 min, predicción 3.6 s | 25 min transcurridos
+2026-11-25 20:51:53 [4/215] completo_rep2 defecto CatBoost: PR-AUC 0.1858, ROC-AUC 0.8915, recall@5%FPR 0.5354 | ajuste 6.7 s, predicción 0.1 s | 25 min transcurridos
+2026-11-25 21:05:14 [5/215] completo_rep2 ajustado CatBoost: PR-AUC 0.1980, ROC-AUC 0.8955, recall@5%FPR 0.5546 | ajuste 3.8 s, búsqueda 13.3 min, predicción 0.1 s | 38 min transcurridos
+2026-11-25 21:05:16 [6/215] 1000_rep3 defecto XGBoost: PR-AUC 0.0946, ROC-AUC 0.8344, recall@5%FPR 0.3972 | 50k 0.0952 (publicado 0.0952) | ajuste 0.2 s, predicción 0.3 s | 38 min transcurridos
+2026-11-25 21:18:21 [7/215] 1000_rep3 ajustado XGBoost: PR-AUC 0.1404, ROC-AUC 0.8691, recall@5%FPR 0.4750 | ajuste 9.5 s, búsqueda 13.1 min, predicción 0.4 s | 51 min transcurridos
+2026-11-25 21:18:22 [8/215] 1000_rep3 defecto LightGBM: PR-AUC 0.0867, ROC-AUC 0.8294, recall@5%FPR 0.3819 | ajuste 0.1 s, predicción 0.2 s | 51 min transcurridos
+2026-11-25 21:19:39 [9/215] 1000_rep3 ajustado LightGBM: PR-AUC 0.1319, ROC-AUC 0.8601, recall@5%FPR 0.4548 | ajuste 0.7 s, búsqueda 1.2 min, predicción 1.4 s | 53 min transcurridos
+2026-11-25 21:19:41 [10/215] 1000_rep3 defecto CatBoost: PR-AUC 0.1219, ROC-AUC 0.8550, recall@5%FPR 0.4368 | ajuste 1.6 s, predicción 0.1 s | 53 min transcurridos
+2026-11-25 21:24:49 [11/215] 1000_rep3 ajustado CatBoost: PR-AUC 0.1336, ROC-AUC 0.8650, recall@5%FPR 0.4663 | ajuste 2.5 s, búsqueda 5.1 min, predicción 0.1 s | 58 min transcurridos
+2026-11-25 21:24:51 [12/215] 2500_rep3 defecto XGBoost: PR-AUC 0.1030, ROC-AUC 0.8423, recall@5%FPR 0.4017 | 50k 0.0944 (publicado 0.0944) | ajuste 0.3 s, predicción 0.3 s | 58 min transcurridos
+2026-11-25 21:37:59 [13/215] 2500_rep3 ajustado XGBoost: PR-AUC 0.1684, ROC-AUC 0.8806, recall@5%FPR 0.5090 | ajuste 7.1 s, búsqueda 13.1 min, predicción 0.3 s | 71 min transcurridos
+2026-11-25 21:38:00 [14/215] 2500_rep3 defecto LightGBM: PR-AUC 0.1121, ROC-AUC 0.8482, recall@5%FPR 0.4131 | ajuste 0.1 s, predicción 0.2 s | 71 min transcurridos
+2026-11-25 21:41:13 [15/215] 2500_rep3 ajustado LightGBM: PR-AUC 0.1414, ROC-AUC 0.8649, recall@5%FPR 0.4656 | ajuste 0.9 s, búsqueda 3.2 min, predicción 0.7 s | 74 min transcurridos
+2026-11-25 21:41:15 [16/215] 2500_rep3 defecto CatBoost: PR-AUC 0.1490, ROC-AUC 0.8720, recall@5%FPR 0.4882 | ajuste 2.1 s, predicción 0.1 s | 74 min transcurridos
+2026-11-25 21:47:33 [17/215] 2500_rep3 ajustado CatBoost: PR-AUC 0.1613, ROC-AUC 0.8789, recall@5%FPR 0.5073 | ajuste 3.1 s, búsqueda 6.3 min, predicción 0.1 s | 80 min transcurridos
+2026-11-25 21:47:35 [18/215] 5000_rep3 defecto XGBoost: PR-AUC 0.1256, ROC-AUC 0.8537, recall@5%FPR 0.4336 | 50k 0.1147 (publicado 0.1147) | ajuste 0.3 s, predicción 0.3 s | 81 min transcurridos
+2026-11-25 21:58:54 [19/215] 5000_rep3 ajustado XGBoost: PR-AUC 0.1689, ROC-AUC 0.8826, recall@5%FPR 0.5122 | ajuste 3.1 s, búsqueda 11.3 min, predicción 0.1 s | 92 min transcurridos
+2026-11-25 21:58:55 [20/215] 5000_rep3 defecto LightGBM: PR-AUC 0.1316, ROC-AUC 0.8628, recall@5%FPR 0.4566 | ajuste 0.2 s, predicción 0.2 s | 92 min transcurridos
+2026-11-25 22:03:11 [21/215] 5000_rep3 ajustado LightGBM: PR-AUC 0.1794, ROC-AUC 0.8845, recall@5%FPR 0.5208 | ajuste 1.7 s, búsqueda 4.1 min, predicción 3.5 s | 96 min transcurridos
+2026-11-25 22:03:14 [22/215] 5000_rep3 defecto CatBoost: PR-AUC 0.1575, ROC-AUC 0.8775, recall@5%FPR 0.5000 | ajuste 2.7 s, predicción 0.1 s | 96 min transcurridos
+2026-11-25 22:11:07 [23/215] 5000_rep3 ajustado CatBoost: PR-AUC 0.1744, ROC-AUC 0.8844, recall@5%FPR 0.5226 | ajuste 4.0 s, búsqueda 7.9 min, predicción 0.1 s | 104 min transcurridos
+2026-11-25 22:11:09 [24/215] 10000_rep3 defecto XGBoost: PR-AUC 0.1482, ROC-AUC 0.8690, recall@5%FPR 0.4795 | 50k 0.1295 (publicado 0.1295) | ajuste 0.5 s, predicción 0.3 s | 104 min transcurridos
+2026-11-25 22:26:13 [25/215] 10000_rep3 ajustado XGBoost: PR-AUC 0.1843, ROC-AUC 0.8895, recall@5%FPR 0.5386 | ajuste 9.0 s, búsqueda 15.0 min, predicción 0.5 s | 119 min transcurridos
+2026-11-25 22:26:14 [26/215] 10000_rep3 defecto LightGBM: PR-AUC 0.1556, ROC-AUC 0.8754, recall@5%FPR 0.4944 | ajuste 0.2 s, predicción 0.2 s | 119 min transcurridos
+2026-11-25 22:30:25 [27/215] 10000_rep3 ajustado LightGBM: PR-AUC 0.1821, ROC-AUC 0.8886, recall@5%FPR 0.5320 | ajuste 2.2 s, búsqueda 4.1 min, predicción 3.0 s | 123 min transcurridos
+2026-11-25 22:30:30 [28/215] 10000_rep3 defecto CatBoost: PR-AUC 0.1622, ROC-AUC 0.8795, recall@5%FPR 0.4976 | ajuste 4.3 s, predicción 0.1 s | 123 min transcurridos
+2026-11-25 22:43:01 [29/215] 10000_rep3 ajustado CatBoost: PR-AUC 0.1724, ROC-AUC 0.8834, recall@5%FPR 0.5240 | ajuste 6.9 s, búsqueda 12.5 min, predicción 0.1 s | 136 min transcurridos
+2026-11-25 22:43:05 [30/215] completo_rep3 defecto XGBoost: PR-AUC 0.1713, ROC-AUC 0.8838, recall@5%FPR 0.5195 | 50k 0.1470 (publicado 0.1470) | ajuste 2.0 s, predicción 0.2 s | 136 min transcurridos
+2026-11-25 22:58:32 [31/215] completo_rep3 ajustado XGBoost: PR-AUC 0.1958, ROC-AUC 0.8947, recall@5%FPR 0.5521 | ajuste 1.6 s, búsqueda 15.4 min, predicción 0.1 s | 151 min transcurridos
+2026-11-25 22:58:33 [32/215] completo_rep3 defecto LightGBM: PR-AUC 0.1882, ROC-AUC 0.8907, recall@5%FPR 0.5438 | ajuste 0.5 s, predicción 0.2 s | 151 min transcurridos
+2026-11-25 23:08:23 [33/215] completo_rep3 ajustado LightGBM: PR-AUC 0.1985, ROC-AUC 0.8951, recall@5%FPR 0.5497 | ajuste 2.5 s, búsqueda 9.8 min, predicción 1.1 s | 161 min transcurridos
+2026-11-25 23:08:31 [34/215] completo_rep3 defecto CatBoost: PR-AUC 0.1853, ROC-AUC 0.8914, recall@5%FPR 0.5403 | ajuste 7.2 s, predicción 0.1 s | 161 min transcurridos
+2026-11-25 23:43:35 [35/215] completo_rep3 ajustado CatBoost: PR-AUC 0.1940, ROC-AUC 0.8930, recall@5%FPR 0.5514 | ajuste 17.9 s, búsqueda 35.1 min, predicción 0.1 s | 197 min transcurridos
+2026-11-25 23:43:37 [36/215] 1000_rep4 defecto XGBoost: PR-AUC 0.1101, ROC-AUC 0.8391, recall@5%FPR 0.3989 | 50k 0.0996 (publicado 0.0996) | ajuste 0.2 s, predicción 0.3 s | 197 min transcurridos
+2026-11-25 23:53:11 [37/215] 1000_rep4 ajustado XGBoost: PR-AUC 0.1437, ROC-AUC 0.8575, recall@5%FPR 0.4521 | ajuste 3.5 s, búsqueda 9.6 min, predicción 0.1 s | 206 min transcurridos
+2026-11-25 23:53:11 [38/215] 1000_rep4 defecto LightGBM: PR-AUC 0.1086, ROC-AUC 0.8352, recall@5%FPR 0.3892 | ajuste 0.1 s, predicción 0.2 s | 206 min transcurridos
+2026-11-25 23:55:38 [39/215] 1000_rep4 ajustado LightGBM: PR-AUC 0.1385, ROC-AUC 0.8612, recall@5%FPR 0.4517 | ajuste 1.4 s, búsqueda 2.4 min, predicción 2.3 s | 209 min transcurridos
+2026-11-25 23:55:41 [40/215] 1000_rep4 defecto CatBoost: PR-AUC 0.1313, ROC-AUC 0.8554, recall@5%FPR 0.4402 | ajuste 1.7 s, predicción 0.1 s | 209 min transcurridos
+2026-11-25 23:59:20 [41/215] 1000_rep4 ajustado CatBoost: PR-AUC 0.1355, ROC-AUC 0.8566, recall@5%FPR 0.4364 | ajuste 2.3 s, búsqueda 3.7 min, predicción 0.1 s | 212 min transcurridos
+2026-11-25 23:59:22 [42/215] 2500_rep4 defecto XGBoost: PR-AUC 0.1270, ROC-AUC 0.8525, recall@5%FPR 0.4413 | 50k 0.1159 (publicado 0.1159) | ajuste 0.3 s, predicción 0.3 s | 212 min transcurridos
+2026-11-26 00:10:01 [43/215] 2500_rep4 ajustado XGBoost: PR-AUC 0.1705, ROC-AUC 0.8757, recall@5%FPR 0.5059 | ajuste 7.0 s, búsqueda 10.6 min, predicción 0.3 s | 223 min transcurridos
+2026-11-26 00:10:02 [44/215] 2500_rep4 defecto LightGBM: PR-AUC 0.1315, ROC-AUC 0.8481, recall@5%FPR 0.4420 | ajuste 0.1 s, predicción 0.2 s | 223 min transcurridos
+2026-11-26 00:12:59 [45/215] 2500_rep4 ajustado LightGBM: PR-AUC 0.1393, ROC-AUC 0.8562, recall@5%FPR 0.4527 | ajuste 0.4 s, búsqueda 2.9 min, predicción 0.4 s | 226 min transcurridos
+2026-11-26 00:13:01 [46/215] 2500_rep4 defecto CatBoost: PR-AUC 0.1497, ROC-AUC 0.8663, recall@5%FPR 0.4778 | ajuste 2.1 s, predicción 0.1 s | 226 min transcurridos
+2026-11-26 00:21:45 [47/215] 2500_rep4 ajustado CatBoost: PR-AUC 0.1574, ROC-AUC 0.8686, recall@5%FPR 0.4798 | ajuste 3.1 s, búsqueda 8.7 min, predicción 0.1 s | 235 min transcurridos
+2026-11-26 00:21:47 [48/215] 5000_rep4 defecto XGBoost: PR-AUC 0.1372, ROC-AUC 0.8597, recall@5%FPR 0.4580 | 50k 0.1241 (publicado 0.1241) | ajuste 0.4 s, predicción 0.4 s | 235 min transcurridos
+2026-11-26 00:31:23 [49/215] 5000_rep4 ajustado XGBoost: PR-AUC 0.1720, ROC-AUC 0.8783, recall@5%FPR 0.5094 | ajuste 3.9 s, búsqueda 9.6 min, predicción 0.1 s | 244 min transcurridos
+2026-11-26 00:31:24 [50/215] 5000_rep4 defecto LightGBM: PR-AUC 0.1424, ROC-AUC 0.8632, recall@5%FPR 0.4673 | ajuste 0.2 s, predicción 0.2 s | 244 min transcurridos
+2026-11-26 00:35:03 [51/215] 5000_rep4 ajustado LightGBM: PR-AUC 0.1760, ROC-AUC 0.8780, recall@5%FPR 0.5080 | ajuste 5.4 s, búsqueda 3.5 min, predicción 4.1 s | 248 min transcurridos
+2026-11-26 00:35:07 [52/215] 5000_rep4 defecto CatBoost: PR-AUC 0.1575, ROC-AUC 0.8696, recall@5%FPR 0.4767 | ajuste 2.8 s, predicción 0.1 s | 248 min transcurridos
+2026-11-26 00:42:07 [53/215] 5000_rep4 ajustado CatBoost: PR-AUC 0.1664, ROC-AUC 0.8741, recall@5%FPR 0.4910 | ajuste 4.5 s, búsqueda 7.0 min, predicción 0.1 s | 255 min transcurridos
+2026-11-26 00:42:09 [54/215] 10000_rep4 defecto XGBoost: PR-AUC 0.1436, ROC-AUC 0.8652, recall@5%FPR 0.4587 | 50k 0.1263 (publicado 0.1263) | ajuste 0.4 s, predicción 0.2 s | 255 min transcurridos
+2026-11-26 00:57:59 [55/215] 10000_rep4 ajustado XGBoost: PR-AUC 0.1882, ROC-AUC 0.8860, recall@5%FPR 0.5247 | ajuste 6.9 s, búsqueda 15.8 min, predicción 0.9 s | 271 min transcurridos
+2026-11-26 00:58:00 [56/215] 10000_rep4 defecto LightGBM: PR-AUC 0.1558, ROC-AUC 0.8709, recall@5%FPR 0.4788 | ajuste 0.2 s, predicción 0.1 s | 271 min transcurridos
+2026-11-26 01:04:00 [57/215] 10000_rep4 ajustado LightGBM: PR-AUC 0.1629, ROC-AUC 0.8751, recall@5%FPR 0.4858 | ajuste 4.4 s, búsqueda 5.9 min, predicción 2.2 s | 277 min transcurridos
+2026-11-26 01:04:05 [58/215] 10000_rep4 defecto CatBoost: PR-AUC 0.1579, ROC-AUC 0.8748, recall@5%FPR 0.4944 | ajuste 4.4 s, predicción 0.1 s | 277 min transcurridos
+2026-11-26 01:16:06 [59/215] 10000_rep4 ajustado CatBoost: PR-AUC 0.1863, ROC-AUC 0.8857, recall@5%FPR 0.5278 | ajuste 5.9 s, búsqueda 12.0 min, predicción 0.1 s | 289 min transcurridos
+2026-11-26 01:16:09 [60/215] completo_rep4 defecto XGBoost: PR-AUC 0.1759, ROC-AUC 0.8846, recall@5%FPR 0.5195 | 50k 0.1590 (publicado 0.1590) | ajuste 1.1 s, predicción 0.2 s | 289 min transcurridos
+2026-11-26 01:35:38 [61/215] completo_rep4 ajustado XGBoost: PR-AUC 0.1973, ROC-AUC 0.8946, recall@5%FPR 0.5462 | ajuste 6.7 s, búsqueda 19.4 min, predicción 0.9 s | 309 min transcurridos
+2026-11-26 01:35:39 [62/215] completo_rep4 defecto LightGBM: PR-AUC 0.1877, ROC-AUC 0.8903, recall@5%FPR 0.5323 | ajuste 0.5 s, predicción 0.2 s | 309 min transcurridos
+2026-11-26 01:43:55 [63/215] completo_rep4 ajustado LightGBM: PR-AUC 0.1995, ROC-AUC 0.8948, recall@5%FPR 0.5438 | ajuste 1.9 s, búsqueda 8.2 min, predicción 1.0 s | 317 min transcurridos
+2026-11-26 01:44:03 [64/215] completo_rep4 defecto CatBoost: PR-AUC 0.1824, ROC-AUC 0.8908, recall@5%FPR 0.5347 | ajuste 7.2 s, predicción 0.1 s | 317 min transcurridos
+2026-11-26 02:08:39 [65/215] completo_rep4 ajustado CatBoost: PR-AUC 0.1938, ROC-AUC 0.8940, recall@5%FPR 0.5452 | ajuste 12.5 s, búsqueda 24.6 min, predicción 0.1 s | 342 min transcurridos
+2026-11-26 02:08:41 [66/215] 1000_rep5 defecto XGBoost: PR-AUC 0.0958, ROC-AUC 0.8295, recall@5%FPR 0.3784 | 50k 0.0917 (publicado 0.0917) | ajuste 0.2 s, predicción 0.3 s | 342 min transcurridos
+2026-11-26 02:17:40 [67/215] 1000_rep5 ajustado XGBoost: PR-AUC 0.1543, ROC-AUC 0.8663, recall@5%FPR 0.4823 | ajuste 2.3 s, búsqueda 9.0 min, predicción 0.1 s | 351 min transcurridos
+2026-11-26 02:17:41 [68/215] 1000_rep5 defecto LightGBM: PR-AUC 0.1115, ROC-AUC 0.8346, recall@5%FPR 0.3996 | ajuste 0.1 s, predicción 0.2 s | 351 min transcurridos
+2026-11-26 02:19:27 [69/215] 1000_rep5 ajustado LightGBM: PR-AUC 0.1295, ROC-AUC 0.8547, recall@5%FPR 0.4427 | ajuste 1.8 s, búsqueda 1.6 min, predicción 3.7 s | 352 min transcurridos
+2026-11-26 02:19:30 [70/215] 1000_rep5 defecto CatBoost: PR-AUC 0.1400, ROC-AUC 0.8596, recall@5%FPR 0.4531 | ajuste 1.7 s, predicción 0.1 s | 352 min transcurridos
+2026-11-26 02:24:10 [71/215] 1000_rep5 ajustado CatBoost: PR-AUC 0.1420, ROC-AUC 0.8628, recall@5%FPR 0.4680 | ajuste 2.6 s, búsqueda 4.7 min, predicción 0.1 s | 357 min transcurridos
+2026-11-26 02:24:12 [72/215] 2500_rep5 defecto XGBoost: PR-AUC 0.1298, ROC-AUC 0.8509, recall@5%FPR 0.4434 | 50k 0.1234 (publicado 0.1234) | ajuste 0.3 s, predicción 0.3 s | 357 min transcurridos
+2026-11-26 02:32:17 [73/215] 2500_rep5 ajustado XGBoost: PR-AUC 0.1662, ROC-AUC 0.8779, recall@5%FPR 0.5056 | ajuste 3.4 s, búsqueda 8.1 min, predicción 0.1 s | 365 min transcurridos
+2026-11-26 02:32:17 [74/215] 2500_rep5 defecto LightGBM: PR-AUC 0.1283, ROC-AUC 0.8499, recall@5%FPR 0.4350 | ajuste 0.1 s, predicción 0.2 s | 365 min transcurridos
+2026-11-26 02:33:46 [75/215] 2500_rep5 ajustado LightGBM: PR-AUC 0.1378, ROC-AUC 0.8568, recall@5%FPR 0.4517 | ajuste 0.7 s, búsqueda 1.5 min, predicción 0.7 s | 367 min transcurridos
+2026-11-26 02:33:49 [76/215] 2500_rep5 defecto CatBoost: PR-AUC 0.1574, ROC-AUC 0.8733, recall@5%FPR 0.4868 | ajuste 2.2 s, predicción 0.1 s | 367 min transcurridos
+2026-11-26 02:39:26 [77/215] 2500_rep5 ajustado CatBoost: PR-AUC 0.1643, ROC-AUC 0.8749, recall@5%FPR 0.4913 | ajuste 3.1 s, búsqueda 5.6 min, predicción 0.1 s | 372 min transcurridos
+2026-11-26 02:39:28 [78/215] 5000_rep5 defecto XGBoost: PR-AUC 0.1512, ROC-AUC 0.8636, recall@5%FPR 0.4698 | 50k 0.1364 (publicado 0.1364) | ajuste 0.4 s, predicción 0.4 s | 372 min transcurridos
+2026-11-26 02:49:38 [79/215] 5000_rep5 ajustado XGBoost: PR-AUC 0.1807, ROC-AUC 0.8873, recall@5%FPR 0.5313 | ajuste 3.1 s, búsqueda 10.2 min, predicción 0.2 s | 383 min transcurridos
+2026-11-26 02:49:39 [80/215] 5000_rep5 defecto LightGBM: PR-AUC 0.1522, ROC-AUC 0.8696, recall@5%FPR 0.4840 | ajuste 0.2 s, predicción 0.2 s | 383 min transcurridos
+2026-11-26 02:55:08 [81/215] 5000_rep5 ajustado LightGBM: PR-AUC 0.1670, ROC-AUC 0.8826, recall@5%FPR 0.5136 | ajuste 5.1 s, búsqueda 5.4 min, predicción 3.7 s | 388 min transcurridos
+2026-11-26 02:55:11 [82/215] 5000_rep5 defecto CatBoost: PR-AUC 0.1631, ROC-AUC 0.8795, recall@5%FPR 0.5021 | ajuste 2.7 s, predicción 0.1 s | 388 min transcurridos
+2026-11-26 03:02:58 [83/215] 5000_rep5 ajustado CatBoost: PR-AUC 0.1780, ROC-AUC 0.8860, recall@5%FPR 0.5236 | ajuste 4.0 s, búsqueda 7.8 min, predicción 0.1 s | 396 min transcurridos
+2026-11-26 03:03:00 [84/215] 10000_rep5 defecto XGBoost: PR-AUC 0.1533, ROC-AUC 0.8726, recall@5%FPR 0.4739 | 50k 0.1372 (publicado 0.1372) | ajuste 0.4 s, predicción 0.3 s | 396 min transcurridos
+2026-11-26 03:16:23 [85/215] 10000_rep5 ajustado XGBoost: PR-AUC 0.1837, ROC-AUC 0.8895, recall@5%FPR 0.5288 | ajuste 2.8 s, búsqueda 13.4 min, predicción 0.1 s | 409 min transcurridos
+2026-11-26 03:16:24 [86/215] 10000_rep5 defecto LightGBM: PR-AUC 0.1637, ROC-AUC 0.8788, recall@5%FPR 0.5035 | ajuste 0.2 s, predicción 0.2 s | 409 min transcurridos
+2026-11-26 03:27:35 [87/215] 10000_rep5 ajustado LightGBM: PR-AUC 0.1757, ROC-AUC 0.8861, recall@5%FPR 0.5222 | ajuste 9.9 s, búsqueda 11.1 min, predicción 3.1 s | 421 min transcurridos
+2026-11-26 03:27:40 [88/215] 10000_rep5 defecto CatBoost: PR-AUC 0.1757, ROC-AUC 0.8831, recall@5%FPR 0.5184 | ajuste 4.4 s, predicción 0.1 s | 421 min transcurridos
+2026-11-26 03:41:26 [89/215] 10000_rep5 ajustado CatBoost: PR-AUC 0.1886, ROC-AUC 0.8887, recall@5%FPR 0.5386 | ajuste 2.7 s, búsqueda 13.8 min, predicción 0.1 s | 434 min transcurridos
+2026-11-26 03:41:30 [90/215] completo_rep5 defecto XGBoost: PR-AUC 0.1745, ROC-AUC 0.8865, recall@5%FPR 0.5316 | 50k 0.1509 (publicado 0.1509) | ajuste 1.4 s, predicción 0.2 s | 434 min transcurridos
+2026-11-26 03:56:02 [91/215] completo_rep5 ajustado XGBoost: PR-AUC 0.2009, ROC-AUC 0.8966, recall@5%FPR 0.5552 | ajuste 5.0 s, búsqueda 14.5 min, predicción 0.2 s | 449 min transcurridos
+2026-11-26 03:56:03 [92/215] completo_rep5 defecto LightGBM: PR-AUC 0.1889, ROC-AUC 0.8917, recall@5%FPR 0.5354 | ajuste 0.5 s, predicción 0.2 s | 449 min transcurridos
+2026-11-26 04:05:19 [93/215] completo_rep5 ajustado LightGBM: PR-AUC 0.1960, ROC-AUC 0.8949, recall@5%FPR 0.5493 | ajuste 2.6 s, búsqueda 9.2 min, predicción 1.4 s | 458 min transcurridos
+2026-11-26 04:05:27 [94/215] completo_rep5 defecto CatBoost: PR-AUC 0.1879, ROC-AUC 0.8922, recall@5%FPR 0.5400 | ajuste 7.1 s, predicción 0.1 s | 458 min transcurridos
+2026-11-26 04:39:05 [95/215] completo_rep5 ajustado CatBoost: PR-AUC 0.1975, ROC-AUC 0.8939, recall@5%FPR 0.5473 | ajuste 18.0 s, búsqueda 33.6 min, predicción 0.1 s | 492 min transcurridos
+2026-11-26 04:39:07 [96/215] 1000_rep6 defecto XGBoost: PR-AUC 0.0678, ROC-AUC 0.7856, recall@5%FPR 0.2957 | 50k 0.0656 (publicado 0.0656) | ajuste 0.2 s, predicción 0.3 s | 492 min transcurridos
+2026-11-26 04:46:45 [97/215] 1000_rep6 ajustado XGBoost: PR-AUC 0.1008, ROC-AUC 0.8328, recall@5%FPR 0.4010 | ajuste 5.0 s, búsqueda 7.6 min, predicción 0.7 s | 500 min transcurridos
+2026-11-26 04:46:46 [98/215] 1000_rep6 defecto LightGBM: PR-AUC 0.0691, ROC-AUC 0.7870, recall@5%FPR 0.3165 | ajuste 0.1 s, predicción 0.2 s | 500 min transcurridos
+2026-11-26 04:48:23 [99/215] 1000_rep6 ajustado LightGBM: PR-AUC 0.0921, ROC-AUC 0.8218, recall@5%FPR 0.3669 | ajuste 4.4 s, búsqueda 1.5 min, predicción 2.6 s | 501 min transcurridos
+2026-11-26 04:48:25 [100/215] 1000_rep6 defecto CatBoost: PR-AUC 0.1029, ROC-AUC 0.8338, recall@5%FPR 0.3940 | ajuste 1.6 s, predicción 0.1 s | 501 min transcurridos
+2026-11-26 05:00:39 [101/215] 1000_rep6 ajustado CatBoost: PR-AUC 0.0997, ROC-AUC 0.8425, recall@5%FPR 0.3958 | ajuste 3.9 s, búsqueda 12.2 min, predicción 0.1 s | 514 min transcurridos
+2026-11-26 05:00:42 [102/215] 2500_rep6 defecto XGBoost: PR-AUC 0.1189, ROC-AUC 0.8418, recall@5%FPR 0.4218 | 50k 0.1116 (publicado 0.1116) | ajuste 0.3 s, predicción 0.4 s | 514 min transcurridos
+2026-11-26 05:14:04 [103/215] 2500_rep6 ajustado XGBoost: PR-AUC 0.1507, ROC-AUC 0.8646, recall@5%FPR 0.4739 | ajuste 9.4 s, búsqueda 13.3 min, predicción 0.5 s | 527 min transcurridos
+2026-11-26 05:14:05 [104/215] 2500_rep6 defecto LightGBM: PR-AUC 0.1179, ROC-AUC 0.8477, recall@5%FPR 0.4336 | ajuste 0.1 s, predicción 0.2 s | 527 min transcurridos
+2026-11-26 05:15:49 [105/215] 2500_rep6 ajustado LightGBM: PR-AUC 0.1358, ROC-AUC 0.8542, recall@5%FPR 0.4503 | ajuste 1.0 s, búsqueda 1.7 min, predicción 1.6 s | 529 min transcurridos
+2026-11-26 05:15:52 [106/215] 2500_rep6 defecto CatBoost: PR-AUC 0.1441, ROC-AUC 0.8632, recall@5%FPR 0.4663 | ajuste 2.2 s, predicción 0.1 s | 529 min transcurridos
+2026-11-26 05:22:44 [107/215] 2500_rep6 ajustado CatBoost: PR-AUC 0.1617, ROC-AUC 0.8721, recall@5%FPR 0.4906 | ajuste 1.0 s, búsqueda 6.9 min, predicción 0.1 s | 536 min transcurridos
+2026-11-26 05:22:47 [108/215] 5000_rep6 defecto XGBoost: PR-AUC 0.1466, ROC-AUC 0.8545, recall@5%FPR 0.4555 | 50k 0.1432 (publicado 0.1432) | ajuste 0.4 s, predicción 0.3 s | 536 min transcurridos
+2026-11-26 05:37:28 [109/215] 5000_rep6 ajustado XGBoost: PR-AUC 0.1752, ROC-AUC 0.8816, recall@5%FPR 0.5160 | ajuste 10.0 s, búsqueda 14.7 min, predicción 0.4 s | 550 min transcurridos
+2026-11-26 05:37:31 [110/215] 5000_rep6 defecto LightGBM: PR-AUC 0.1425, ROC-AUC 0.8567, recall@5%FPR 0.4587 | ajuste 2.3 s, predicción 0.2 s | 550 min transcurridos
+2026-11-26 05:41:18 [111/215] 5000_rep6 ajustado LightGBM: PR-AUC 0.1743, ROC-AUC 0.8773, recall@5%FPR 0.5188 | ajuste 0.7 s, búsqueda 3.8 min, predicción 1.2 s | 554 min transcurridos
+2026-11-26 05:41:22 [112/215] 5000_rep6 defecto CatBoost: PR-AUC 0.1678, ROC-AUC 0.8761, recall@5%FPR 0.5042 | ajuste 2.8 s, predicción 0.1 s | 554 min transcurridos
+2026-11-26 05:49:39 [113/215] 5000_rep6 ajustado CatBoost: PR-AUC 0.1769, ROC-AUC 0.8824, recall@5%FPR 0.5163 | ajuste 4.1 s, búsqueda 8.3 min, predicción 0.1 s | 563 min transcurridos
+2026-11-26 05:49:41 [114/215] 10000_rep6 defecto XGBoost: PR-AUC 0.1503, ROC-AUC 0.8557, recall@5%FPR 0.4534 | 50k 0.1403 (publicado 0.1403) | ajuste 0.4 s, predicción 0.3 s | 563 min transcurridos
+2026-11-26 06:04:30 [115/215] 10000_rep6 ajustado XGBoost: PR-AUC 0.1590, ROC-AUC 0.8682, recall@5%FPR 0.4816 | ajuste 7.9 s, búsqueda 14.8 min, predicción 1.7 s | 577 min transcurridos
+2026-11-26 06:04:31 [116/215] 10000_rep6 defecto LightGBM: PR-AUC 0.1589, ROC-AUC 0.8693, recall@5%FPR 0.4826 | ajuste 0.2 s, predicción 0.2 s | 577 min transcurridos
+2026-11-26 06:10:42 [117/215] 10000_rep6 ajustado LightGBM: PR-AUC 0.1875, ROC-AUC 0.8832, recall@5%FPR 0.5247 | ajuste 1.5 s, búsqueda 6.1 min, predicción 2.4 s | 584 min transcurridos
+2026-11-26 06:10:47 [118/215] 10000_rep6 defecto CatBoost: PR-AUC 0.1709, ROC-AUC 0.8751, recall@5%FPR 0.4972 | ajuste 4.3 s, predicción 0.1 s | 584 min transcurridos
+2026-11-26 06:23:30 [119/215] 10000_rep6 ajustado CatBoost: PR-AUC 0.1808, ROC-AUC 0.8814, recall@5%FPR 0.5149 | ajuste 5.6 s, búsqueda 12.7 min, predicción 0.1 s | 596 min transcurridos
+2026-11-26 06:23:33 [120/215] completo_rep6 defecto XGBoost: PR-AUC 0.1720, ROC-AUC 0.8839, recall@5%FPR 0.5153 | 50k 0.1537 (publicado 0.1537) | ajuste 1.0 s, predicción 0.2 s | 596 min transcurridos
+2026-11-26 06:47:48 [121/215] completo_rep6 ajustado XGBoost: PR-AUC 0.1937, ROC-AUC 0.8941, recall@5%FPR 0.5410 | ajuste 12.5 s, búsqueda 24.2 min, predicción 1.6 s | 621 min transcurridos
+2026-11-26 06:47:50 [122/215] completo_rep6 defecto LightGBM: PR-AUC 0.1892, ROC-AUC 0.8908, recall@5%FPR 0.5295 | ajuste 0.5 s, predicción 0.2 s | 621 min transcurridos
+2026-11-26 06:57:08 [123/215] completo_rep6 ajustado LightGBM: PR-AUC 0.1884, ROC-AUC 0.8919, recall@5%FPR 0.5431 | ajuste 1.5 s, búsqueda 9.3 min, predicción 0.7 s | 630 min transcurridos
+2026-11-26 06:57:16 [124/215] completo_rep6 defecto CatBoost: PR-AUC 0.1818, ROC-AUC 0.8918, recall@5%FPR 0.5323 | ajuste 7.1 s, predicción 0.1 s | 630 min transcurridos
+2026-11-26 07:21:58 [125/215] completo_rep6 ajustado CatBoost: PR-AUC 0.1836, ROC-AUC 0.8916, recall@5%FPR 0.5393 | ajuste 3.9 s, búsqueda 24.7 min, predicción 0.1 s | 655 min transcurridos
+2026-11-26 07:21:59 [126/215] 1000_rep7 defecto XGBoost: PR-AUC 0.1123, ROC-AUC 0.8447, recall@5%FPR 0.4232 | 50k 0.0986 (publicado 0.0986) | ajuste 0.2 s, predicción 0.3 s | 655 min transcurridos
+2026-11-26 07:33:30 [127/215] 1000_rep7 ajustado XGBoost: PR-AUC 0.1516, ROC-AUC 0.8679, recall@5%FPR 0.4743 | ajuste 6.7 s, búsqueda 11.5 min, predicción 0.2 s | 666 min transcurridos
+2026-11-26 07:33:31 [128/215] 1000_rep7 defecto LightGBM: PR-AUC 0.1164, ROC-AUC 0.8351, recall@5%FPR 0.4149 | ajuste 0.1 s, predicción 0.2 s | 666 min transcurridos
+2026-11-26 07:34:44 [129/215] 1000_rep7 ajustado LightGBM: PR-AUC 0.1287, ROC-AUC 0.8517, recall@5%FPR 0.4434 | ajuste 0.4 s, búsqueda 1.2 min, predicción 0.6 s | 668 min transcurridos
+2026-11-26 07:34:46 [130/215] 1000_rep7 defecto CatBoost: PR-AUC 0.1475, ROC-AUC 0.8673, recall@5%FPR 0.4677 | ajuste 1.7 s, predicción 0.1 s | 668 min transcurridos
+2026-11-26 07:37:21 [131/215] 1000_rep7 ajustado CatBoost: PR-AUC 0.1303, ROC-AUC 0.8591, recall@5%FPR 0.4517 | ajuste 0.6 s, búsqueda 2.6 min, predicción 0.1 s | 670 min transcurridos
+2026-11-26 07:37:23 [132/215] 2500_rep7 defecto XGBoost: PR-AUC 0.1435, ROC-AUC 0.8629, recall@5%FPR 0.4778 | 50k 0.1310 (publicado 0.1310) | ajuste 0.3 s, predicción 0.3 s | 670 min transcurridos
+2026-11-26 07:46:15 [133/215] 2500_rep7 ajustado XGBoost: PR-AUC 0.1494, ROC-AUC 0.8708, recall@5%FPR 0.4892 | ajuste 6.3 s, búsqueda 8.8 min, predicción 0.7 s | 679 min transcurridos
+2026-11-26 07:46:16 [134/215] 2500_rep7 defecto LightGBM: PR-AUC 0.1454, ROC-AUC 0.8631, recall@5%FPR 0.4795 | ajuste 0.1 s, predicción 0.2 s | 679 min transcurridos
+2026-11-26 07:48:41 [135/215] 2500_rep7 ajustado LightGBM: PR-AUC 0.1470, ROC-AUC 0.8655, recall@5%FPR 0.4889 | ajuste 0.4 s, búsqueda 2.4 min, predicción 0.2 s | 682 min transcurridos
+2026-11-26 07:48:44 [136/215] 2500_rep7 defecto CatBoost: PR-AUC 0.1655, ROC-AUC 0.8783, recall@5%FPR 0.4944 | ajuste 2.1 s, predicción 0.1 s | 682 min transcurridos
+2026-11-26 07:55:55 [137/215] 2500_rep7 ajustado CatBoost: PR-AUC 0.1732, ROC-AUC 0.8823, recall@5%FPR 0.5080 | ajuste 3.5 s, búsqueda 7.2 min, predicción 0.1 s | 689 min transcurridos
+2026-11-26 07:55:57 [138/215] 5000_rep7 defecto XGBoost: PR-AUC 0.1535, ROC-AUC 0.8704, recall@5%FPR 0.4871 | 50k 0.1344 (publicado 0.1344) | ajuste 0.5 s, predicción 0.3 s | 689 min transcurridos
+2026-11-26 08:06:24 [139/215] 5000_rep7 ajustado XGBoost: PR-AUC 0.1763, ROC-AUC 0.8835, recall@5%FPR 0.5111 | ajuste 5.8 s, búsqueda 10.4 min, predicción 0.3 s | 699 min transcurridos
+2026-11-26 08:06:25 [140/215] 5000_rep7 defecto LightGBM: PR-AUC 0.1542, ROC-AUC 0.8734, recall@5%FPR 0.4903 | ajuste 0.2 s, predicción 0.2 s | 699 min transcurridos
+2026-11-26 08:10:22 [141/215] 5000_rep7 ajustado LightGBM: PR-AUC 0.1640, ROC-AUC 0.8780, recall@5%FPR 0.5035 | ajuste 1.8 s, búsqueda 3.9 min, predicción 2.4 s | 703 min transcurridos
+2026-11-26 08:10:26 [142/215] 5000_rep7 defecto CatBoost: PR-AUC 0.1789, ROC-AUC 0.8827, recall@5%FPR 0.5170 | ajuste 2.7 s, predicción 0.1 s | 703 min transcurridos
+2026-11-26 08:19:01 [143/215] 5000_rep7 ajustado CatBoost: PR-AUC 0.1859, ROC-AUC 0.8871, recall@5%FPR 0.5250 | ajuste 4.5 s, búsqueda 8.6 min, predicción 0.1 s | 712 min transcurridos
+2026-11-26 08:19:03 [144/215] 10000_rep7 defecto XGBoost: PR-AUC 0.1597, ROC-AUC 0.8743, recall@5%FPR 0.4976 | 50k 0.1495 (publicado 0.1495) | ajuste 0.4 s, predicción 0.3 s | 712 min transcurridos
+2026-11-26 08:36:55 [145/215] 10000_rep7 ajustado XGBoost: PR-AUC 0.1819, ROC-AUC 0.8873, recall@5%FPR 0.5261 | ajuste 11.0 s, búsqueda 17.8 min, predicción 1.0 s | 730 min transcurridos
+2026-11-26 08:36:56 [146/215] 10000_rep7 defecto LightGBM: PR-AUC 0.1554, ROC-AUC 0.8762, recall@5%FPR 0.4986 | ajuste 0.2 s, predicción 0.2 s | 730 min transcurridos
+2026-11-26 08:42:38 [147/215] 10000_rep7 ajustado LightGBM: PR-AUC 0.1873, ROC-AUC 0.8882, recall@5%FPR 0.5309 | ajuste 1.4 s, búsqueda 5.6 min, predicción 2.0 s | 736 min transcurridos
+2026-11-26 08:42:43 [148/215] 10000_rep7 defecto CatBoost: PR-AUC 0.1757, ROC-AUC 0.8836, recall@5%FPR 0.5163 | ajuste 4.3 s, predicción 0.1 s | 736 min transcurridos
+2026-11-26 23:48:56 Entorno: {'grupo': 'boosting', 'python': '3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]', 'plataforma': 'Linux-6.6.159+-x86_64-with-glibc2.39', 'cpu': 'Intel(R) Xeon(R) CPU @ 2.20GHz', 'nucleos_logicos': 12, 'gpu': 'NVIDIA A100-SXM4-40GB', 'memoria_gpu_gb': 42.4, 'ensayos_optuna': 100, 'gpu_boosting': False, 'tabpfn': '2.1.3', 'torch': '2.7.1+cu118', 'scikit-learn': '1.6.1', 'xgboost': '2.1.4', 'lightgbm': '4.6.0', 'catboost': '1.2.8', 'optuna': '4.2.1', 'tensorflow': '2.11.0', 'numpy': '1.24.4', 'pandas': '2.3.1', 'scipy': '1.13.1'}
+2026-11-26 23:49:05 Prueba completa: 205,011 solicitudes (2878 fraudes); validación 20,000 (237 fraudes)
+2026-11-26 23:49:06 Reanudando: 233 resultados ya guardados en resultados_boosting.csv
+2026-11-26 23:49:06 Pendientes: 67 ajustes (boosting)
+2026-11-27 00:01:29 [1/67] 10000_rep7 ajustado CatBoost: PR-AUC 0.1865, ROC-AUC 0.8875, recall@5%FPR 0.5306 | ajuste 5.5 s, búsqueda 12.3 min, predicción 0.1 s | 12 min transcurridos
+2026-11-27 00:01:32 [2/67] completo_rep7 defecto XGBoost: PR-AUC 0.1724, ROC-AUC 0.8816, recall@5%FPR 0.5153 | 50k 0.1565 (publicado 0.1560) | ajuste 1.0 s, predicción 0.2 s | 12 min transcurridos
+2026-11-27 00:19:41 [3/67] completo_rep7 ajustado XGBoost: PR-AUC 0.1956, ROC-AUC 0.8942, recall@5%FPR 0.5417 | ajuste 8.1 s, búsqueda 18.1 min, predicción 0.2 s | 31 min transcurridos
+2026-11-27 00:19:42 [4/67] completo_rep7 defecto LightGBM: PR-AUC 0.1886, ROC-AUC 0.8901, recall@5%FPR 0.5278 | ajuste 0.6 s, predicción 0.2 s | 31 min transcurridos
+2026-11-27 00:32:29 [5/67] completo_rep7 ajustado LightGBM: PR-AUC 0.1923, ROC-AUC 0.8939, recall@5%FPR 0.5407 | ajuste 8.7 s, búsqueda 12.7 min, predicción 3.3 s | 43 min transcurridos
+2026-11-27 00:32:37 [6/67] completo_rep7 defecto CatBoost: PR-AUC 0.1888, ROC-AUC 0.8916, recall@5%FPR 0.5375 | ajuste 7.0 s, predicción 0.1 s | 44 min transcurridos
+2026-11-27 00:51:43 [7/67] completo_rep7 ajustado CatBoost: PR-AUC 0.1974, ROC-AUC 0.8941, recall@5%FPR 0.5504 | ajuste 3.7 s, búsqueda 19.1 min, predicción 0.1 s | 63 min transcurridos
+2026-11-27 00:51:45 [8/67] 1000_rep8 defecto XGBoost: PR-AUC 0.1014, ROC-AUC 0.8321, recall@5%FPR 0.3951 | 50k 0.0958 (publicado 0.0958) | ajuste 0.2 s, predicción 0.2 s | 63 min transcurridos
+2026-11-27 01:04:34 [9/67] 1000_rep8 ajustado XGBoost: PR-AUC 0.1222, ROC-AUC 0.8475, recall@5%FPR 0.4392 | ajuste 8.9 s, búsqueda 12.8 min, predicción 0.4 s | 75 min transcurridos
+2026-11-27 01:04:35 [10/67] 1000_rep8 defecto LightGBM: PR-AUC 0.1044, ROC-AUC 0.8334, recall@5%FPR 0.3996 | ajuste 0.1 s, predicción 0.2 s | 75 min transcurridos
+2026-11-27 01:05:26 [11/67] 1000_rep8 ajustado LightGBM: PR-AUC 0.1174, ROC-AUC 0.8431, recall@5%FPR 0.4295 | ajuste 0.4 s, búsqueda 0.8 min, predicción 0.6 s | 76 min transcurridos
+2026-11-27 01:05:28 [12/67] 1000_rep8 defecto CatBoost: PR-AUC 0.1240, ROC-AUC 0.8571, recall@5%FPR 0.4441 | ajuste 1.6 s, predicción 0.1 s | 76 min transcurridos
+2026-11-27 01:08:29 [13/67] 1000_rep8 ajustado CatBoost: PR-AUC 0.1181, ROC-AUC 0.8510, recall@5%FPR 0.4291 | ajuste 1.7 s, búsqueda 3.0 min, predicción 0.1 s | 79 min transcurridos
+2026-11-27 01:08:31 [14/67] 2500_rep8 defecto XGBoost: PR-AUC 0.1119, ROC-AUC 0.8432, recall@5%FPR 0.4038 | 50k 0.0993 (publicado 0.0993) | ajuste 0.3 s, predicción 0.3 s | 79 min transcurridos
+2026-11-27 01:22:39 [15/67] 2500_rep8 ajustado XGBoost: PR-AUC 0.1506, ROC-AUC 0.8684, recall@5%FPR 0.4732 | ajuste 9.0 s, búsqueda 14.1 min, predicción 0.5 s | 94 min transcurridos
+2026-11-27 01:22:40 [16/67] 2500_rep8 defecto LightGBM: PR-AUC 0.1213, ROC-AUC 0.8463, recall@5%FPR 0.4208 | ajuste 0.1 s, predicción 0.2 s | 94 min transcurridos
+2026-11-27 01:25:34 [17/67] 2500_rep8 ajustado LightGBM: PR-AUC 0.1259, ROC-AUC 0.8536, recall@5%FPR 0.4267 | ajuste 0.6 s, búsqueda 2.9 min, predicción 0.8 s | 96 min transcurridos
+2026-11-27 01:25:37 [18/67] 2500_rep8 defecto CatBoost: PR-AUC 0.1468, ROC-AUC 0.8676, recall@5%FPR 0.4726 | ajuste 2.1 s, predicción 0.1 s | 97 min transcurridos
+2026-11-27 01:30:30 [19/67] 2500_rep8 ajustado CatBoost: PR-AUC 0.1317, ROC-AUC 0.8596, recall@5%FPR 0.4475 | ajuste 3.6 s, búsqueda 4.9 min, predicción 0.1 s | 101 min transcurridos
+2026-11-27 01:30:32 [20/67] 5000_rep8 defecto XGBoost: PR-AUC 0.1335, ROC-AUC 0.8590, recall@5%FPR 0.4548 | 50k 0.1160 (publicado 0.1160) | ajuste 0.3 s, predicción 0.3 s | 101 min transcurridos
+2026-11-27 01:41:23 [21/67] 5000_rep8 ajustado XGBoost: PR-AUC 0.1647, ROC-AUC 0.8732, recall@5%FPR 0.4913 | ajuste 2.8 s, búsqueda 10.8 min, predicción 0.1 s | 112 min transcurridos
+2026-11-27 01:41:26 [22/67] 5000_rep8 defecto LightGBM: PR-AUC 0.1328, ROC-AUC 0.8620, recall@5%FPR 0.4621 | ajuste 2.6 s, predicción 0.2 s | 112 min transcurridos
+2026-11-27 01:47:12 [23/67] 5000_rep8 ajustado LightGBM: PR-AUC 0.1623, ROC-AUC 0.8722, recall@5%FPR 0.4882 | ajuste 1.1 s, búsqueda 5.7 min, predicción 2.1 s | 118 min transcurridos
+2026-11-27 01:47:16 [24/67] 5000_rep8 defecto CatBoost: PR-AUC 0.1616, ROC-AUC 0.8752, recall@5%FPR 0.4948 | ajuste 2.7 s, predicción 0.1 s | 118 min transcurridos
+2026-11-27 01:54:34 [25/67] 5000_rep8 ajustado CatBoost: PR-AUC 0.1707, ROC-AUC 0.8785, recall@5%FPR 0.5042 | ajuste 4.0 s, búsqueda 7.3 min, predicción 0.1 s | 125 min transcurridos
+2026-11-27 01:54:36 [26/67] 10000_rep8 defecto XGBoost: PR-AUC 0.1494, ROC-AUC 0.8697, recall@5%FPR 0.4767 | 50k 0.1318 (publicado 0.1318) | ajuste 0.4 s, predicción 0.4 s | 125 min transcurridos
+2026-11-27 02:04:03 [27/67] 10000_rep8 ajustado XGBoost: PR-AUC 0.1802, ROC-AUC 0.8824, recall@5%FPR 0.5215 | ajuste 3.8 s, búsqueda 9.4 min, predicción 0.2 s | 135 min transcurridos
+2026-11-27 02:04:06 [28/67] 10000_rep8 defecto LightGBM: PR-AUC 0.1519, ROC-AUC 0.8739, recall@5%FPR 0.4892 | ajuste 1.9 s, predicción 0.1 s | 135 min transcurridos
+2026-11-27 02:08:37 [29/67] 10000_rep8 ajustado LightGBM: PR-AUC 0.1824, ROC-AUC 0.8832, recall@5%FPR 0.5236 | ajuste 1.2 s, búsqueda 4.4 min, predicción 2.0 s | 140 min transcurridos
+2026-11-27 02:08:42 [30/67] 10000_rep8 defecto CatBoost: PR-AUC 0.1659, ROC-AUC 0.8797, recall@5%FPR 0.5094 | ajuste 4.3 s, predicción 0.1 s | 140 min transcurridos
+2026-11-27 02:19:57 [31/67] 10000_rep8 ajustado CatBoost: PR-AUC 0.1836, ROC-AUC 0.8852, recall@5%FPR 0.5205 | ajuste 5.7 s, búsqueda 11.2 min, predicción 0.1 s | 151 min transcurridos
+2026-11-27 02:20:00 [32/67] completo_rep8 defecto XGBoost: PR-AUC 0.1683, ROC-AUC 0.8837, recall@5%FPR 0.5139 | 50k 0.1510 (publicado 0.1509) | ajuste 1.1 s, predicción 0.2 s | 151 min transcurridos
+2026-11-27 02:41:06 [33/67] completo_rep8 ajustado XGBoost: PR-AUC 0.1978, ROC-AUC 0.8951, recall@5%FPR 0.5539 | ajuste 14.4 s, búsqueda 21.0 min, predicción 1.7 s | 172 min transcurridos
+2026-11-27 02:41:07 [34/67] completo_rep8 defecto LightGBM: PR-AUC 0.1910, ROC-AUC 0.8913, recall@5%FPR 0.5420 | ajuste 0.5 s, predicción 0.2 s | 172 min transcurridos
+2026-11-27 02:52:32 [35/67] completo_rep8 ajustado LightGBM: PR-AUC 0.1933, ROC-AUC 0.8932, recall@5%FPR 0.5473 | ajuste 9.4 s, búsqueda 11.3 min, predicción 4.1 s | 183 min transcurridos
+2026-11-27 02:52:39 [36/67] completo_rep8 defecto CatBoost: PR-AUC 0.1852, ROC-AUC 0.8912, recall@5%FPR 0.5285 | ajuste 6.8 s, predicción 0.1 s | 184 min transcurridos
+2026-11-27 03:17:31 [37/67] completo_rep8 ajustado CatBoost: PR-AUC 0.2022, ROC-AUC 0.8959, recall@5%FPR 0.5483 | ajuste 12.3 s, búsqueda 24.9 min, predicción 0.1 s | 208 min transcurridos
+2026-11-27 03:17:33 [38/67] 1000_rep9 defecto XGBoost: PR-AUC 0.1057, ROC-AUC 0.8302, recall@5%FPR 0.3919 | 50k 0.0997 (publicado 0.0997) | ajuste 0.2 s, predicción 0.3 s | 208 min transcurridos
+2026-11-27 03:28:17 [39/67] 1000_rep9 ajustado XGBoost: PR-AUC 0.1388, ROC-AUC 0.8634, recall@5%FPR 0.4656 | ajuste 6.7 s, búsqueda 10.7 min, predicción 0.2 s | 219 min transcurridos
+2026-11-27 03:28:18 [40/67] 1000_rep9 defecto LightGBM: PR-AUC 0.1123, ROC-AUC 0.8339, recall@5%FPR 0.4003 | ajuste 0.1 s, predicción 0.2 s | 219 min transcurridos
+2026-11-27 03:29:23 [41/67] 1000_rep9 ajustado LightGBM: PR-AUC 0.1359, ROC-AUC 0.8546, recall@5%FPR 0.4607 | ajuste 0.2 s, búsqueda 1.1 min, predicción 0.2 s | 220 min transcurridos
+2026-11-27 03:29:26 [42/67] 1000_rep9 defecto CatBoost: PR-AUC 0.1431, ROC-AUC 0.8612, recall@5%FPR 0.4691 | ajuste 1.7 s, predicción 0.1 s | 220 min transcurridos
+2026-11-27 03:34:32 [43/67] 1000_rep9 ajustado CatBoost: PR-AUC 0.1457, ROC-AUC 0.8617, recall@5%FPR 0.4670 | ajuste 2.5 s, búsqueda 5.1 min, predicción 0.1 s | 225 min transcurridos
+2026-11-27 03:34:34 [44/67] 2500_rep9 defecto XGBoost: PR-AUC 0.1263, ROC-AUC 0.8503, recall@5%FPR 0.4340 | 50k 0.1174 (publicado 0.1174) | ajuste 0.3 s, predicción 0.3 s | 225 min transcurridos
+2026-11-27 03:41:05 [45/67] 2500_rep9 ajustado XGBoost: PR-AUC 0.1566, ROC-AUC 0.8686, recall@5%FPR 0.4851 | ajuste 0.8 s, búsqueda 6.5 min, predicción 0.0 s | 232 min transcurridos
+2026-11-27 03:41:06 [46/67] 2500_rep9 defecto LightGBM: PR-AUC 0.1341, ROC-AUC 0.8493, recall@5%FPR 0.4388 | ajuste 0.2 s, predicción 0.2 s | 232 min transcurridos
+2026-11-27 03:45:07 [47/67] 2500_rep9 ajustado LightGBM: PR-AUC 0.1455, ROC-AUC 0.8661, recall@5%FPR 0.4722 | ajuste 2.6 s, búsqueda 3.9 min, predicción 3.4 s | 236 min transcurridos
+2026-11-27 03:45:10 [48/67] 2500_rep9 defecto CatBoost: PR-AUC 0.1613, ROC-AUC 0.8729, recall@5%FPR 0.4951 | ajuste 2.1 s, predicción 0.1 s | 236 min transcurridos
+2026-11-27 03:55:28 [49/67] 2500_rep9 ajustado CatBoost: PR-AUC 0.1642, ROC-AUC 0.8750, recall@5%FPR 0.4951 | ajuste 3.5 s, búsqueda 10.3 min, predicción 0.1 s | 246 min transcurridos
+2026-11-27 03:55:30 [50/67] 5000_rep9 defecto XGBoost: PR-AUC 0.1334, ROC-AUC 0.8608, recall@5%FPR 0.4531 | 50k 0.1182 (publicado 0.1182) | ajuste 0.4 s, predicción 0.3 s | 246 min transcurridos
+2026-11-27 04:09:54 [51/67] 5000_rep9 ajustado XGBoost: PR-AUC 0.1736, ROC-AUC 0.8824, recall@5%FPR 0.5149 | ajuste 9.7 s, búsqueda 14.4 min, predicción 0.6 s | 261 min transcurridos
+2026-11-27 04:09:55 [52/67] 5000_rep9 defecto LightGBM: PR-AUC 0.1277, ROC-AUC 0.8608, recall@5%FPR 0.4399 | ajuste 0.2 s, predicción 0.2 s | 261 min transcurridos
+2026-11-27 04:13:45 [53/67] 5000_rep9 ajustado LightGBM: PR-AUC 0.1475, ROC-AUC 0.8663, recall@5%FPR 0.4778 | ajuste 1.8 s, búsqueda 3.8 min, predicción 1.7 s | 265 min transcurridos
+2026-11-27 04:13:48 [54/67] 5000_rep9 defecto CatBoost: PR-AUC 0.1617, ROC-AUC 0.8773, recall@5%FPR 0.4927 | ajuste 2.7 s, predicción 0.1 s | 265 min transcurridos
+2026-11-27 04:21:56 [55/67] 5000_rep9 ajustado CatBoost: PR-AUC 0.1668, ROC-AUC 0.8778, recall@5%FPR 0.4976 | ajuste 4.5 s, búsqueda 8.1 min, predicción 0.1 s | 273 min transcurridos
+2026-11-27 04:21:58 [56/67] 10000_rep9 defecto XGBoost: PR-AUC 0.1347, ROC-AUC 0.8685, recall@5%FPR 0.4701 | 50k 0.1250 (publicado 0.1250) | ajuste 0.5 s, predicción 0.3 s | 273 min transcurridos
+2026-11-27 04:35:41 [57/67] 10000_rep9 ajustado XGBoost: PR-AUC 0.1713, ROC-AUC 0.8823, recall@5%FPR 0.5142 | ajuste 1.4 s, búsqueda 13.7 min, predicción 0.0 s | 287 min transcurridos
+2026-11-27 04:35:45 [58/67] 10000_rep9 defecto LightGBM: PR-AUC 0.1433, ROC-AUC 0.8728, recall@5%FPR 0.4858 | ajuste 3.1 s, predicción 0.2 s | 287 min transcurridos
+2026-11-27 04:45:44 [59/67] 10000_rep9 ajustado LightGBM: PR-AUC 0.1725, ROC-AUC 0.8839, recall@5%FPR 0.5181 | ajuste 2.4 s, búsqueda 9.9 min, predicción 3.4 s | 297 min transcurridos
+2026-11-27 04:45:49 [60/67] 10000_rep9 defecto CatBoost: PR-AUC 0.1618, ROC-AUC 0.8805, recall@5%FPR 0.5094 | ajuste 4.3 s, predicción 0.1 s | 297 min transcurridos
+2026-11-27 04:58:32 [61/67] 10000_rep9 ajustado CatBoost: PR-AUC 0.1805, ROC-AUC 0.8863, recall@5%FPR 0.5271 | ajuste 5.7 s, búsqueda 12.7 min, predicción 0.1 s | 309 min transcurridos
+2026-11-27 04:58:35 [62/67] completo_rep9 defecto XGBoost: PR-AUC 0.1785, ROC-AUC 0.8862, recall@5%FPR 0.5191 | 50k 0.1629 (publicado 0.1629) | ajuste 1.0 s, predicción 0.2 s | 309 min transcurridos
+2026-11-27 05:13:26 [63/67] completo_rep9 ajustado XGBoost: PR-AUC 0.1980, ROC-AUC 0.8955, recall@5%FPR 0.5497 | ajuste 2.4 s, búsqueda 14.8 min, predicción 0.1 s | 324 min transcurridos
+2026-11-27 05:13:28 [64/67] completo_rep9 defecto LightGBM: PR-AUC 0.1835, ROC-AUC 0.8906, recall@5%FPR 0.5334 | ajuste 0.7 s, predicción 0.2 s | 324 min transcurridos
+2026-11-27 05:25:26 [65/67] completo_rep9 ajustado LightGBM: PR-AUC 0.1946, ROC-AUC 0.8953, recall@5%FPR 0.5466 | ajuste 7.3 s, búsqueda 11.9 min, predicción 2.6 s | 336 min transcurridos
+2026-11-27 05:25:34 [66/67] completo_rep9 defecto CatBoost: PR-AUC 0.1874, ROC-AUC 0.8900, recall@5%FPR 0.5358 | ajuste 6.9 s, predicción 0.1 s | 336 min transcurridos
+2026-11-27 05:45:50 [67/67] completo_rep9 ajustado CatBoost: PR-AUC 0.1981, ROC-AUC 0.8947, recall@5%FPR 0.5445 | ajuste 10.3 s, búsqueda 20.3 min, predicción 0.1 s | 357 min transcurridos
+2026-11-27 05:45:50 Terminado.

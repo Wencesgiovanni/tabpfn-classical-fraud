@@ -26,6 +26,14 @@ Prueba de ablación (--conjunto v5sx): la variante V sin x1 ni x2, solo con 10,0
 filas de validación, prueba y entrenamiento son las mismas que en v5 (el submuestreo depende
 solo de la etiqueta y de la semilla), así que la comparación con v5 es pareada.
   python exportar_para_colab.py --conjunto v5sx
+
+Estudio ampliado (--conjunto ampliado): BAF Base con la prueba completa (las 205,011 solicitudes
+de los meses 6-7, en lugar de la submuestra de 50,000), los mismos 50 conjuntos de entrenamiento
+y la misma validación que el estudio principal, y además el conjunto "todo" (las 675,666
+solicitudes de los meses 0-4, sin submuestreo). Escribe paquete_colab/ampliado/ con datos,
+particiones, huellas, etiquetas_prueba.npz (etiquetas de la prueba y posiciones de la submuestra
+de 50,000) y resultados_publicados.csv. Lo usa ampliado_colab.py.
+  python exportar_para_colab.py --conjunto ampliado
 """
 import argparse
 import hashlib
@@ -78,14 +86,78 @@ def comparar_con_estudio(indices, huellas):
               "referencia; revisa que data/Base.csv sea el archivo Base.csv original de BAF.")
 
 
+def exportar_ampliado(ruta_datos):
+    """Paquete del estudio ampliado: prueba completa (meses 6-7) y conjunto 'todo'."""
+    salida = SALIDA / "ampliado"
+    salida.mkdir(parents=True, exist_ok=True)
+    crudo = ef.cargar_datos(ruta_datos, ef.BASE_DIR / "data" / f"{ruta_datos.stem}_cache.pkl", print)
+    assert crudo.shape == (1000000, 32), crudo.shape
+    np.savez_compressed(salida / "datos_baf.npz", valores=crudo.to_numpy(dtype=np.float64),
+                        columnas=np.array(crudo.columns, dtype=str))
+    df = ef.limpiar(crudo)
+    columnas = [c for c in df.columns if c not in ef.EXCLUIR]
+    entren, valid, prueba = df[df.month <= 4], df[df.month == 5], df[df.month >= 6]
+    Xv, _ = ef.submuestra_estratificada(valid[columnas], valid[ef.OBJETIVO], N_VAL, 0)
+    X50, _ = ef.submuestra_estratificada(prueba[columnas], prueba[ef.OBJETIVO], N_TEST, 0)
+    Xt, yt = prueba[columnas], prueba[ef.OBJETIVO].to_numpy().astype(int)
+    # Posición, dentro de la prueba completa, de cada fila de la submuestra de 50,000 (en su orden)
+    posicion = {idx: i for i, idx in enumerate(Xt.index)}
+    pos50 = np.array([posicion[i] for i in X50.index])
+    indices = {"validacion": Xv.index.to_numpy(), "prueba": Xt.index.to_numpy(),
+               "prueba_50k_pos": pos50, "entrenamiento_todo_rep0": entren.index.to_numpy()}
+    huellas = {"conjunto": "Base, prueba completa", "n_val": N_VAL, "n_test": int(len(yt)),
+               "fraudes_prueba": int(yt.sum()), "n_test_50k": N_TEST,
+               "columnas_predictoras": columnas, "entrenamiento": {}}
+    ref = json.loads((REFERENCIA / "huellas.json").read_text(encoding="utf-8"))
+    iguales_50k = 0
+    for tam in TAMANOS + ["todo"]:
+        for rep in range(REPS if tam != "todo" else 1):
+            semilla = 1000 + rep
+            if tam == "todo":
+                Xtr, ytr = entren[columnas], entren[ef.OBJETIVO]
+            else:
+                Xtr, ytr = ef.entrenamiento(entren, columnas, tam, semilla, Args)
+            prep = ef.preprocesador(columnas).fit(Xtr)
+            Pt = np.round(prep.transform(Xt).astype(np.float64), 5)
+            clave = f"{tam}_rep{rep}"
+            indices["entrenamiento_" + clave] = Xtr.index.to_numpy()
+            huellas["entrenamiento"][clave] = {"semilla": semilla, "n": int(len(ytr)),
+                                               "fraudes": int(ytr.sum()),
+                                               "columnas_preprocesadas": int(Pt.shape[1]),
+                                               "huella_prueba": huella(Pt)}
+            if tam != "todo":
+                # La submuestra de 50,000 dentro de la prueba completa debe dar la misma matriz
+                # que en el estudio principal
+                iguales_50k += huella(Pt[pos50]) == ref["entrenamiento"][clave]["huella_prueba"]
+        print("particiones listas:", tam)
+    np.savez_compressed(salida / "particiones.npz", **indices)
+    np.savez_compressed(salida / "etiquetas_prueba.npz", y=yt, prueba_50k_pos=pos50)
+    (salida / "huellas.json").write_text(json.dumps(huellas, indent=1), encoding="utf-8")
+    print(f"Prueba completa: {len(yt):,} solicitudes, {int(yt.sum())} fraudes; "
+          f"'todo': {len(entren):,} solicitudes, {int(entren[ef.OBJETIVO].sum())} fraudes")
+    print(f"Submuestra de 50,000 idéntica a la del estudio principal: {iguales_50k}/50")
+    if iguales_50k != 50:
+        print("AVISO: la submuestra de 50,000 no reproduce las matrices del estudio principal")
+    for archivo in ["experimento_fraude.py", "ampliado_colab.py"]:
+        shutil.copy(ef.BASE_DIR / archivo, SALIDA / archivo)
+    shutil.copy(ef.BASE_DIR / "resultados_finales" / "resultados_crudos.csv",
+                salida / "resultados_publicados.csv")
+    for f in sorted(salida.iterdir()):
+        if f.is_file():
+            print(f"{f.name}: {f.stat().st_size / 1e6:.1f} MB")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--conjunto", choices=["base"] + list(VARIANTES) + list(ABLACIONES),
+    ap.add_argument("--conjunto", choices=["base", "ampliado"] + list(VARIANTES) + list(ABLACIONES),
                     default="base")
     ap.add_argument("--datos", default=None,
                     help="archivo CSV (por defecto data/Base.csv o data/Variant <n>.csv)")
     args = ap.parse_args()
+    if args.conjunto == "ampliado":
+        exportar_ampliado(Path(args.datos) if args.datos else ef.BASE_DIR / "data" / "Base.csv")
+        return
     base = args.conjunto == "base"
     quitar = []
     if args.conjunto in ABLACIONES:

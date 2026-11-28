@@ -1,0 +1,22 @@
+{
+  "grupo": "tabpfn35",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "plataforma": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "nucleos_logicos": 12,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "memoria_gpu_gb": 42.4,
+  "ensayos_optuna": 100,
+  "gpu_boosting": false,
+  "tabpfn": "9.1.0",
+  "torch": "2.14.1+cu130",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "catboost": "no instalado",
+  "optuna": "no instalado",
+  "tensorflow": "2.21.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scipy": "1.16.3"
+}

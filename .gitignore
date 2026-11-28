@@ -5,3 +5,7 @@ paquete_colab/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+# Descargas comprimidas, registros de las comprobaciones rápidas y archivos intermedios
+resultados_colab/*.zip
+resultados_colab/ampliado/errores_*.log
+resultados_finales/ampliado/bootstrap_pareado_*.csv

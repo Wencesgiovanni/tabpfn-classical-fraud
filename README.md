@@ -12,7 +12,10 @@ Keras network), each with default and tuned hyperparameters, on the Base variant
 Account Fraud (BAF) dataset. Models are trained on 1,000 to 67,400 rows under a temporal split
 (months 0–4 train, 5 validation, 6–7 test), with ten repetitions per training size. A
 robustness analysis repeats the comparison on the five biased variants of BAF (Variants I–V),
-with an ablation of Variant V without the attributes `x1` and `x2`.
+with an ablation of Variant V without the attributes `x1` and `x2`. An extended evaluation on
+Base scores every model on the full test set (205,011 applications), adds LightGBM and CatBoost,
+tunes the three gradient-boosting models with 100 Optuna trials, also trains them on all 675,666
+applications of months 0–4, and adds a paired bootstrap over the test applications.
 
 The source code is commented in Spanish; this README and all outputs used in the article are
 in English.
@@ -27,15 +30,19 @@ in English.
 | `tabpfn35_colab.py` | Runs TabPFN-3.5 on Colab with the same partitions. |
 | `preparar_resultados_finales.py` | Merges the Colab outputs and writes the summary, statistical tests and Figures 2–6 to `resultados_finales/`. |
 | `figura_correlacion.py` | Figure 1 (correlation matrix of the BAF variables). |
-| `generar_tablas_latex.py` | Tables 4–7 and A1–A3 of the article in LaTeX (`resultados_finales/tablas.tex`). |
-| `analizar_robustez.py` | Robustness analysis on Base and Variants I–V and the ablation: statistical tests, Figure 7 and Tables 8–9 (`resultados_finales/robustez/`). |
+| `generar_tablas_latex.py` | Tables 5–8 and A1–A3 of the article in LaTeX (`resultados_finales/tablas.tex`). |
+| `analizar_robustez.py` | Robustness analysis on Base and Variants I–V and the ablation: statistical tests, Figure 7 and Tables 9–10 (`resultados_finales/robustez/`). |
+| `ampliado_colab.py` | Runs the extended evaluation on Colab: full test set, Optuna search spaces, boosting on all rows, TabPFN v2 and TabPFN-3.5; saves the test scores of every model. |
+| `bootstrap_pareado.py` | Paired stratified bootstrap over the test applications (2,000 replicates), from the saved scores. |
+| `analizar_ampliado.py` | Summaries, statistical tests and Tables 11–12 of the extended evaluation (`resultados_finales/ampliado/`). |
 | `diagnostico_x1_x2.py` | Univariate ROC-AUC per period and Kolmogorov–Smirnov statistic of `x1` and `x2` in Variants III and V. |
 | `colab/ejecutar_en_colab.ipynb` | Notebook that runs the experiments on a Colab A100. |
 | `colab/variantes_en_colab.ipynb` | Notebook that runs the variants and the ablation on a Colab A100. |
+| `colab/ampliado_en_colab.ipynb` | Notebook that runs the extended evaluation on a Colab A100. |
 | `particiones/` | Reference partitions (`particiones.npz`) and SHA-256 fingerprints of every preprocessed test matrix (`huellas.json`) used in the article. |
-| `resultados_colab/` | Raw outputs of the Colab runs used in the article (one row per model, training size and repetition) and the software environments; `resultados_colab/variantes/v1`–`v5` and `v5sx` hold those of the variants and of the ablation, with their partitions and fingerprints. |
+| `resultados_colab/` | Raw outputs of the Colab runs used in the article (one row per model, training size and repetition) and the software environments; `resultados_colab/variantes/v1`–`v5` and `v5sx` hold those of the variants and of the ablation, with their partitions and fingerprints; `resultados_colab/ampliado/` holds those of the extended evaluation, with its partitions, fingerprints and run logs. |
 | `resultados_finales/` | Everything reported in the article: summaries, statistical tests, figures and tables. |
-| `requirements-clasicos-v2.txt`, `requirements-tabpfn35.txt` | The two software environments (see below). |
+| `requirements-clasicos-v2.txt`, `requirements-tabpfn35.txt`, `requirements-ampliado.txt` | The software environments (see below). |
 
 Internal model names are in Spanish: `SVM lineal` (linear SVM), `Logistic L1`, `Ridge`,
 `Random Forest`, `XGBoost`, `MLP sklearn`, `Red Keras` (Keras NN), `TabPFN` (TabPFN v2) and
@@ -71,7 +78,7 @@ from `Base.csv`; those of the copy used in the study are kept in
 ## Software environments
 
 TabPFN v2 and TabPFN-3.5 require incompatible versions of the `tabpfn` package, so the
-experiments used two software environments on the same type of machine (Section 4.9 of the
+experiments used two software environments on the same type of machine (Section 4.10 of the
 article):
 
 * **Classical models and TabPFN v2** — Python 3.9, `requirements-clasicos-v2.txt`
@@ -84,11 +91,16 @@ All models were fitted, scored and timed on Google Colab virtual machines of the
 with an NVIDIA A100-SXM4 GPU (80 GB) and a 12-core Intel Xeon CPU at 2.20 GHz: the TabPFN models
 on the GPU and the classical models on the CPU. The exact package versions of each run are in
 `resultados_colab/entorno_*.json`, and every per-repetition result, including all times, is in
-`resultados_colab/`. The ablation ran on the same type of machine with the 40 GB version of the
-A100.
+`resultados_colab/`. The ablation and the extended evaluation ran on the same type of machine
+with the 40 GB version of the A100 (some CPU-only gradient-boosting sessions of the extended
+evaluation ran on machines with the 80 GB version). The extended evaluation used the first
+environment with LightGBM, CatBoost and Optuna added (`requirements-ampliado.txt`); its
+TabPFN-3.5 runs, like those on the variants, used a later version of the second environment
+(see `resultados_colab/ampliado/entorno_tabpfn35.json`).
 
 The remaining scripts (`preparar_resultados_finales.py`, `figura_correlacion.py`,
-`generar_tablas_latex.py`, `analizar_robustez.py` and `diagnostico_x1_x2.py`) fit no model and measure no time: they only aggregate these results
+`generar_tablas_latex.py`, `analizar_robustez.py`, `bootstrap_pareado.py`, `analizar_ampliado.py`
+and `diagnostico_x1_x2.py`) fit no model and measure no time: they only aggregate these results
 into summaries, statistical tests, figures and tables, and they give identical outputs on any
 computer with the first environment (no GPU needed).
 
@@ -101,13 +113,26 @@ From the repository root, with the first environment:
 ```bash
 python preparar_resultados_finales.py   # summary, statistical tests, Figures 2-6
 python figura_correlacion.py            # Figure 1 (needs data/Base.csv)
-python generar_tablas_latex.py          # Tables 4-7, A1-A3 -> resultados_finales/tablas.tex
-python analizar_robustez.py             # robustness: Figure 7, Tables 8-9 -> resultados_finales/robustez/
+python generar_tablas_latex.py          # Tables 5-8, A1-A3 -> resultados_finales/tablas.tex
+python analizar_robustez.py             # robustness: Figure 7, Tables 9-10 -> resultados_finales/robustez/
 python diagnostico_x1_x2.py             # x1, x2 diagnostic (needs data/Variant III.csv, data/Variant V.csv)
 ```
 
-The first command reads `resultados_colab/` and regenerates every file in
+The first command reads `resultados_colab/` and regenerates the files of the main study in
 `resultados_finales/`.
+
+The tables of the extended evaluation need `data/Base.csv`, because the published values used
+for comparison are copied into the package:
+
+```bash
+python exportar_para_colab.py --conjunto ampliado   # creates paquete_colab/ampliado/
+python analizar_ampliado.py                         # -> resultados_finales/ampliado/
+```
+
+The test scores of every model (about 0.8 GB) are not included in the repository; they are
+produced by the full rerun below. Without them, `analizar_ampliado.py` uses the published
+bootstrap results (`resultados_finales/ampliado/bootstrap_pareado.csv`) and does not rewrite
+`submuestra_50k_percentil.csv`.
 
 ### Full rerun of the experiments (A100 GPU, several hours)
 
@@ -140,6 +165,26 @@ differences were at most 0.001, below its standard deviation across repetitions
 3. Copy the outputs to `resultados_colab/variantes/` (without `datos_baf.npz` and `puntajes/`)
    and run `python analizar_robustez.py`.
 
+### Rerun of the extended evaluation (A100 GPU)
+
+1. `python exportar_para_colab.py --conjunto ampliado` creates `paquete_colab/ampliado/` and
+   copies `ampliado_colab.py` to `paquete_colab/`.
+2. Copy `paquete_colab/` to `My Drive/paquete_colab`, open `colab/ampliado_en_colab.ipynb` with
+   an A100 runtime and run its cells in order (Part A: classical models, gradient boosting and
+   TabPFN v2; Part B: TabPFN-3.5). The notebook states the approximate duration of each group;
+   interrupted runs resume where they stopped.
+3. Copy the result files, logs and environment files to `resultados_colab/ampliado/`, keep the
+   folder `puntajes/` in `paquete_colab/ampliado/`, and run
+
+```bash
+python bootstrap_pareado.py --puntajes paquete_colab/ampliado/puntajes \
+       --etiquetas paquete_colab/ampliado/etiquetas_prueba.npz
+python analizar_ampliado.py
+```
+
+The bootstrap takes a few hours on a desktop CPU; with `--escenarios` (one training size per
+process) and then `--unir`, the sizes can be computed in parallel with identical results.
+
 ## Correspondence between the article and the outputs
 
 | Article | File in `resultados_finales/` |
@@ -149,10 +194,14 @@ differences were at most 0.001, below its standard deviation across repetitions
 | Figure 3 | `fig_curva_aprendizaje.png` |
 | Figures 4 and 5 | `fig_costo_10000.png`, `fig_costo_completo.png` |
 | Figure 6 | `fig_importancia.png` (`importancia.csv`, `importancia_resumen.csv`, `importancia_concordancia_spearman.csv`) |
-| Tables 4–7 and A1–A3 | `tablas.tex` |
-| Figure 7, Tables 8–9 (Sections 5.8–5.9) | `robustez/fig_robustez.png`, `robustez/tabla_robustez_paneles.tex`, `robustez/tabla_ablacion.tex` |
+| Tables 5–8 and A1–A3 | `tablas.tex` |
+| Figure 7, Tables 9–10 (Sections 5.8–5.9) | `robustez/fig_robustez.png`, `robustez/tabla_robustez_paneles.tex`, `robustez/tabla_ablacion.tex` |
 | Robustness tests and summaries | `robustez/pruebas_robustez.txt`, `robustez/robustez_*.csv`, `robustez/ablacion_v5_sin_x.csv` |
 | Diagnostic of `x1` and `x2` (Section 5.9) | `robustez/diagnostico_x1_x2.csv` |
+| Table 3 (Optuna search spaces) | `espacio()` in `ampliado_colab.py` |
+| Table 11 (Section 5.10) | `ampliado/tabla_ampliado.tex` (`ampliado/resumen_ampliado.csv`) |
+| Table 12 (paired bootstrap) | `ampliado/tabla_bootstrap.tex` (`ampliado/bootstrap_pareado.csv`) |
+| Other results of Section 5.10 | `ampliado/wilcoxon_holm_ampliado*.csv`, `concordancia_50k.csv`, `reproduccion_50k.csv`, `optuna_vs_busqueda_50k.csv`, `submuestra_50k_percentil.csv`; times in `resultados_colab/ampliado/resultados_*.csv` |
 | Section 5.3 (Friedman and paired Wilcoxon–Holm tests) | `pruebas_estadisticas.txt`, `wilcoxon_holm*_*.csv` |
 | Means, standard deviations and 95% CIs | `resumen.csv`, `resumen.md` |
 | Per-repetition results | `resultados_crudos.csv` |
