@@ -28,13 +28,13 @@ in English.
 | `exportar_para_colab.py` | Builds the exact partitions (validation, test and the 50 training sets) and the package for Google Colab; checks them against `particiones/`. |
 | `tiempos_colab.py` | Runs the classical models and TabPFN v2 (and the permutation importance) on Colab, measuring fit, search and inference times. |
 | `tabpfn35_colab.py` | Runs TabPFN-3.5 on Colab with the same partitions. |
-| `preparar_resultados_finales.py` | Merges the Colab outputs and writes the summary, statistical tests and Figures 2–6 to `resultados_finales/`. |
-| `figura_correlacion.py` | Figure 1 (correlation matrix of the BAF variables). |
-| `generar_tablas_latex.py` | Tables 5–8 and A1–A3 of the article in LaTeX (`resultados_finales/tablas.tex`). |
-| `analizar_robustez.py` | Robustness analysis on Base and Variants I–V and the ablation: statistical tests, Figure 7 and Tables 9–10 (`resultados_finales/robustez/`). |
+| `preparar_resultados_finales.py` | Merges the Colab outputs and writes the summary, statistical tests and Figures 1–3, S2 and S3 to `resultados_finales/`. |
+| `figura_correlacion.py` | Figure S1 (correlation matrix of the BAF variables). |
+| `generar_tablas_latex.py` | Tables 5–7 and S1–S4 of the article in LaTeX (`resultados_finales/tablas.tex`). |
+| `analizar_robustez.py` | Robustness analysis on Base and Variants I–V and the ablation: statistical tests, Figure 4 and Tables 8–9 (`resultados_finales/robustez/`). |
 | `ampliado_colab.py` | Runs the extended evaluation on Colab: full test set, Optuna search spaces, boosting on all rows, TabPFN v2 and TabPFN-3.5; saves the test scores of every model. |
 | `bootstrap_pareado.py` | Paired stratified bootstrap over the test applications (2,000 replicates), from the saved scores. |
-| `analizar_ampliado.py` | Summaries, statistical tests and Tables 11–12 of the extended evaluation (`resultados_finales/ampliado/`). |
+| `analizar_ampliado.py` | Summaries, statistical tests and Tables 10–11 of the extended evaluation (`resultados_finales/ampliado/`). |
 | `diagnostico_x1_x2.py` | Univariate ROC-AUC per period and Kolmogorov–Smirnov statistic of `x1` and `x2` in Variants III and V. |
 | `colab/ejecutar_en_colab.ipynb` | Notebook that runs the experiments on a Colab A100. |
 | `colab/variantes_en_colab.ipynb` | Notebook that runs the variants and the ablation on a Colab A100. |
@@ -78,7 +78,7 @@ from `Base.csv`; those of the copy used in the study are kept in
 ## Software environments
 
 TabPFN v2 and TabPFN-3.5 require incompatible versions of the `tabpfn` package, so the
-experiments used two software environments on the same type of machine (Section 4.10 of the
+experiments used two software environments on the same type of machine (Section 4.9 of the
 article):
 
 * **Classical models and TabPFN v2** — Python 3.9, `requirements-clasicos-v2.txt`
@@ -111,10 +111,10 @@ computer with the first environment (no GPU needed).
 From the repository root, with the first environment:
 
 ```bash
-python preparar_resultados_finales.py   # summary, statistical tests, Figures 2-6
-python figura_correlacion.py            # Figure 1 (needs data/Base.csv)
-python generar_tablas_latex.py          # Tables 5-8, A1-A3 -> resultados_finales/tablas.tex
-python analizar_robustez.py             # robustness: Figure 7, Tables 9-10 -> resultados_finales/robustez/
+python preparar_resultados_finales.py   # summary, statistical tests, Figures 1-3, S2, S3
+python figura_correlacion.py            # Figure S1 (needs data/Base.csv)
+python generar_tablas_latex.py          # Tables 5-7, S1-S4 -> resultados_finales/tablas.tex
+python analizar_robustez.py             # robustness: Figure 4, Tables 8-9 -> resultados_finales/robustez/
 python diagnostico_x1_x2.py             # x1, x2 diagnostic (needs data/Variant III.csv, data/Variant V.csv)
 ```
 
@@ -187,21 +187,24 @@ process) and then `--unir`, the sizes can be computed in parallel with identical
 
 ## Correspondence between the article and the outputs
 
+Tables and figures numbered with S are in the Supplementary Information (Online Resource 1) of
+the article.
+
 | Article | File in `resultados_finales/` |
 |---|---|
-| Figure 1 | `fig_correlacion.png` |
-| Figure 2 | `fig_desempeno.png` |
-| Figure 3 | `fig_curva_aprendizaje.png` |
-| Figures 4 and 5 | `fig_costo_10000.png`, `fig_costo_completo.png` |
-| Figure 6 | `fig_importancia.png` (`importancia.csv`, `importancia_resumen.csv`, `importancia_concordancia_spearman.csv`) |
-| Tables 5–8 and A1–A3 | `tablas.tex` |
-| Figure 7, Tables 9–10 (Sections 5.8–5.9) | `robustez/fig_robustez.png`, `robustez/tabla_robustez_paneles.tex`, `robustez/tabla_ablacion.tex` |
+| Figure 1 | `fig_desempeno.png` |
+| Figure 2 | `fig_curva_aprendizaje.png` |
+| Figure 3 and Figure S2 | `fig_costo_completo.png`, `fig_costo_10000.png` |
+| Figure S1 | `fig_correlacion.png` |
+| Figure S3 | `fig_importancia.png` (`importancia.csv`, `importancia_resumen.csv`, `importancia_concordancia_spearman.csv`) |
+| Tables 5–7 and S1–S4 | `tablas.tex` |
+| Figure 4, Tables 8–9 (Sections 5.6–5.7) | `robustez/fig_robustez.png`, `robustez/tabla_robustez_paneles.tex`, `robustez/tabla_ablacion.tex` |
 | Robustness tests and summaries | `robustez/pruebas_robustez.txt`, `robustez/robustez_*.csv`, `robustez/ablacion_v5_sin_x.csv` |
-| Diagnostic of `x1` and `x2` (Section 5.9) | `robustez/diagnostico_x1_x2.csv` |
+| Diagnostic of `x1` and `x2` (Section 5.7) | `robustez/diagnostico_x1_x2.csv` |
 | Table 3 (Optuna search spaces) | `espacio()` in `ampliado_colab.py` |
-| Table 11 (Section 5.10) | `ampliado/tabla_ampliado.tex` (`ampliado/resumen_ampliado.csv`) |
-| Table 12 (paired bootstrap) | `ampliado/tabla_bootstrap.tex` (`ampliado/bootstrap_pareado.csv`) |
-| Other results of Section 5.10 | `ampliado/wilcoxon_holm_ampliado*.csv`, `concordancia_50k.csv`, `reproduccion_50k.csv`, `optuna_vs_busqueda_50k.csv`, `submuestra_50k_percentil.csv`; times in `resultados_colab/ampliado/resultados_*.csv` |
+| Table 10 (Section 5.8) | `ampliado/tabla_ampliado.tex` (`ampliado/resumen_ampliado.csv`) |
+| Table 11 (paired bootstrap) | `ampliado/tabla_bootstrap.tex` (`ampliado/bootstrap_pareado.csv`) |
+| Other results of Section 5.8 | `ampliado/wilcoxon_holm_ampliado*.csv`, `concordancia_50k.csv`, `reproduccion_50k.csv`, `optuna_vs_busqueda_50k.csv`, `submuestra_50k_percentil.csv`; times in `resultados_colab/ampliado/resultados_*.csv` |
 | Section 5.3 (Friedman and paired Wilcoxon–Holm tests) | `pruebas_estadisticas.txt`, `wilcoxon_holm*_*.csv` |
 | Means, standard deviations and 95% CIs | `resumen.csv`, `resumen.md` |
 | Per-repetition results | `resultados_crudos.csv` |
